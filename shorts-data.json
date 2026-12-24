@@ -1,5 +1,101 @@
 [
   {
+    "id": "AvcE3F-NBLg",
+    "region": "global",
+    "regionLabel": "글로벌",
+    "title": "I’m sorry 😅",
+    "channel": "Dooko Go",
+    "category": "TubeTrending Shorts 48H",
+    "shortsUrl": "https://www.youtube.com/shorts/AvcE3F-NBLg",
+    "thumbnail": "https://i.ytimg.com/vi/AvcE3F-NBLg/hqdefault.jpg",
+    "viewsGained": 11247755,
+    "likeCount": 45583,
+    "sourceRank": 10,
+    "sourceWindow": "48H",
+    "sourceName": "TubeTrending Most Viewed New Shorts",
+    "sourceUrl": "https://www.tubetrending.com/?duration=shorts&lang=en",
+    "collectedAt": "2026-12-24T10:44:24+09:00",
+    "publishedAt": "2026-12-22",
+    "matchNotes": [
+      "source: TubeTrending most viewed new videos shorts filter",
+      "shorts text signal",
+      "manual visual/audio check recommended",
+      "portrait inferred from shorts source",
+      "metadata: YouTube Data API video details"
+    ],
+    "isShort9x16": true,
+    "duration": 18,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": 0.5625
+  },
+  {
+    "id": "I2cfCMUr2aM",
+    "region": "kr",
+    "regionLabel": "대한민국",
+    "title": "15초또성공⁉️🎵 #춤추는예삐#춤추는곰돌#afstarz#댄스#kpop#dance#shorts#Challenge#music#챌린지#랜덤댄스#크리에이터#15초#타이머#NEON#에버랜드",
+    "channel": "춤추는예삐🎵",
+    "category": "YouTube Data API Shorts Search",
+    "shortsUrl": "https://www.youtube.com/shorts/I2cfCMUr2aM",
+    "thumbnail": "https://i.ytimg.com/vi/I2cfCMUr2aM/hqdefault.jpg",
+    "viewsGained": 729716,
+    "likeCount": 12571,
+    "sourceRank": 12,
+    "sourceWindow": "api-viewCount",
+    "sourceName": "YouTube Data API - 대한민국",
+    "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
+    "collectedAt": "2026-12-24T10:44:24+09:00",
+    "publishedAt": "2026-12-12",
+    "matchNotes": [
+      "source: YouTube Data API v3",
+      "api query: #shorts 댄스 음악 챌린지",
+      "official search and video metadata",
+      "api short-duration shorts candidate",
+      "core keyword: challenge, dance, 댄스, 챌린지",
+      "music/trend signal: music",
+      "shorts text signal",
+      "manual visual/audio check recommended"
+    ],
+    "duration": 18,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": 0.5625,
+    "isShort9x16": true
+  },
+  {
+    "id": "EMch-XyMOAM",
+    "region": "ph",
+    "regionLabel": "필리핀",
+    "title": "Dance Se Souber ~ Tiktok Mashup 2026 December 💜",
+    "channel": "Tiktok Dance se souber",
+    "category": "YouTube Data API Shorts Search",
+    "shortsUrl": "https://www.youtube.com/shorts/EMch-XyMOAM",
+    "thumbnail": "https://i.ytimg.com/vi/EMch-XyMOAM/hqdefault.jpg",
+    "viewsGained": 373181,
+    "likeCount": 2316,
+    "sourceRank": 24,
+    "sourceWindow": "api-viewCount",
+    "sourceName": "YouTube Data API - 필리핀",
+    "sourceUrl": "https://www.youtube.com/results?search_query=Philippines+trending+shorts+dance+music",
+    "collectedAt": "2026-12-24T10:44:24+09:00",
+    "publishedAt": "2026-12-17",
+    "matchNotes": [
+      "source: YouTube Data API v3",
+      "api query: Philippines trending shorts dance music",
+      "official search and video metadata",
+      "api short-duration shorts candidate",
+      "core keyword: dance",
+      "shorts text signal",
+      "excluded signal: mashup",
+      "manual visual/audio check recommended"
+    ],
+    "duration": 15,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": 0.5625,
+    "isShort9x16": true
+  },
+  {
     "id": "4AB2pXC199k",
     "region": "global",
     "regionLabel": "글로벌",
@@ -8,8 +104,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/4AB2pXC199k",
     "thumbnail": "https://i.ytimg.com/vi/4AB2pXC199k/hqdefault.jpg",
-    "viewsGained": 45383477,
-    "likeCount": 299845,
+    "viewsGained": 45542976,
+    "likeCount": 300404,
     "sourceRank": 5,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -26,7 +122,8 @@
     "duration": 16,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "vXz-y_hNZVM",
@@ -37,8 +134,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/vXz-y_hNZVM",
     "thumbnail": "https://i.ytimg.com/vi/vXz-y_hNZVM/hqdefault.jpg",
-    "viewsGained": 40855154,
-    "likeCount": 219693,
+    "viewsGained": 41149078,
+    "likeCount": 221268,
     "sourceRank": 13,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -58,7 +155,8 @@
     "duration": 20,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "gdmKvkz6eaY",
@@ -69,8 +167,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/gdmKvkz6eaY",
     "thumbnail": "https://i.ytimg.com/vi/gdmKvkz6eaY/hqdefault.jpg",
-    "viewsGained": 36279365,
-    "likeCount": 199653,
+    "viewsGained": 36378770,
+    "likeCount": 201122,
     "sourceRank": 24,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -89,7 +187,8 @@
     "duration": 17,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "JleSvlhHYa8",
@@ -100,8 +199,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/JleSvlhHYa8",
     "thumbnail": "https://i.ytimg.com/vi/JleSvlhHYa8/hqdefault.jpg",
-    "viewsGained": 32599701,
-    "likeCount": 195905,
+    "viewsGained": 32625459,
+    "likeCount": 196059,
     "sourceRank": 16,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -118,7 +217,8 @@
     "duration": 29,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "q1fVY2tewcs",
@@ -129,8 +229,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/q1fVY2tewcs",
     "thumbnail": "https://i.ytimg.com/vi/q1fVY2tewcs/hqdefault.jpg",
-    "viewsGained": 23286935,
-    "likeCount": 229267,
+    "viewsGained": 23480861,
+    "likeCount": 231202,
     "sourceRank": 8,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -147,7 +247,8 @@
     "duration": 17,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "MEPpSVjr14o",
@@ -158,8 +259,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/MEPpSVjr14o",
     "thumbnail": "https://i.ytimg.com/vi/MEPpSVjr14o/hqdefault.jpg",
-    "viewsGained": 24089772,
-    "likeCount": 149769,
+    "viewsGained": 24218617,
+    "likeCount": 150606,
     "sourceRank": 18,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -176,7 +277,8 @@
     "duration": 10,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "2JE_RYH5Sm4",
@@ -187,8 +289,8 @@
     "category": "Music",
     "shortsUrl": "https://www.youtube.com/shorts/2JE_RYH5Sm4",
     "thumbnail": "https://i.ytimg.com/vi/2JE_RYH5Sm4/hqdefault.jpg",
-    "viewsGained": 21869912,
-    "likeCount": 130335,
+    "viewsGained": 22015335,
+    "likeCount": 131638,
     "sourceRank": 14,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -207,7 +309,8 @@
     "duration": 20,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "XnvmBAG7cjY",
@@ -218,8 +321,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/XnvmBAG7cjY",
     "thumbnail": "https://i.ytimg.com/vi/XnvmBAG7cjY/hqdefault.jpg",
-    "viewsGained": 20389012,
-    "likeCount": 137322,
+    "viewsGained": 20406883,
+    "likeCount": 137496,
     "sourceRank": 7,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -237,7 +340,8 @@
     "duration": 13,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "TB-02UT6Zmw",
@@ -248,8 +352,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/TB-02UT6Zmw",
     "thumbnail": "https://i.ytimg.com/vi/TB-02UT6Zmw/hqdefault.jpg",
-    "viewsGained": 14753647,
-    "likeCount": 200910,
+    "viewsGained": 14771451,
+    "likeCount": 201160,
     "sourceRank": 19,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -266,7 +370,8 @@
     "duration": 33,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "4A9zPmsWuKI",
@@ -277,8 +382,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/4A9zPmsWuKI",
     "thumbnail": "https://i.ytimg.com/vi/4A9zPmsWuKI/hqdefault.jpg",
-    "viewsGained": 9084478,
-    "likeCount": 258991,
+    "viewsGained": 9235295,
+    "likeCount": 263020,
     "sourceRank": 42,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -295,7 +400,8 @@
     "duration": 11,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "z1x_QxOlMoc",
@@ -306,8 +412,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/z1x_QxOlMoc",
     "thumbnail": "https://i.ytimg.com/vi/z1x_QxOlMoc/hqdefault.jpg",
-    "viewsGained": 10984400,
-    "likeCount": 75719,
+    "viewsGained": 11023365,
+    "likeCount": 76456,
     "sourceRank": 29,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -324,7 +430,8 @@
     "duration": 38,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "0rA4AD7AZng",
@@ -335,8 +442,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/0rA4AD7AZng",
     "thumbnail": "https://i.ytimg.com/vi/0rA4AD7AZng/hqdefault.jpg",
-    "viewsGained": 9269106,
-    "likeCount": 61226,
+    "viewsGained": 9277506,
+    "likeCount": 61272,
     "sourceRank": 40,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -353,7 +460,8 @@
     "duration": 12,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Pn5D-O5Qzu0",
@@ -364,9 +472,9 @@
     "category": "TubeTrending Shorts 48H",
     "shortsUrl": "https://www.youtube.com/shorts/Pn5D-O5Qzu0",
     "thumbnail": "https://i.ytimg.com/vi/Pn5D-O5Qzu0/hqdefault.jpg",
-    "viewsGained": 11614300,
-    "likeCount": 263067,
-    "sourceRank": 8,
+    "viewsGained": 12123545,
+    "likeCount": 274200,
+    "sourceRank": 7,
     "sourceWindow": "48H",
     "sourceName": "TubeTrending Most Viewed New Shorts",
     "sourceUrl": "https://www.tubetrending.com/?duration=shorts&lang=en",
@@ -383,7 +491,8 @@
     "duration": 30,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "G9QbTleckSY",
@@ -394,9 +503,9 @@
     "category": "TubeTrending Shorts 48H",
     "shortsUrl": "https://www.youtube.com/shorts/G9QbTleckSY",
     "thumbnail": "https://i.ytimg.com/vi/G9QbTleckSY/hqdefault.jpg",
-    "viewsGained": 12344250,
-    "likeCount": 214437,
-    "sourceRank": 7,
+    "viewsGained": 12386688,
+    "likeCount": 216190,
+    "sourceRank": 6,
     "sourceWindow": "48H",
     "sourceName": "TubeTrending Most Viewed New Shorts",
     "sourceUrl": "https://www.tubetrending.com/?duration=shorts&lang=en",
@@ -413,7 +522,8 @@
     "duration": 31,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "wpv_Sb1LeXc",
@@ -424,8 +534,8 @@
     "category": "TubeTrending Shorts 48H",
     "shortsUrl": "https://www.youtube.com/shorts/wpv_Sb1LeXc",
     "thumbnail": "https://i.ytimg.com/vi/wpv_Sb1LeXc/hqdefault.jpg",
-    "viewsGained": 17669475,
-    "likeCount": 75738,
+    "viewsGained": 17671423,
+    "likeCount": 75751,
     "sourceRank": 5,
     "sourceWindow": "48H",
     "sourceName": "TubeTrending Most Viewed New Shorts",
@@ -445,7 +555,8 @@
     "duration": 16,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Qt71j0tL_Uw",
@@ -456,8 +567,8 @@
     "category": "TubeTrending Shorts 48H",
     "shortsUrl": "https://www.youtube.com/shorts/Qt71j0tL_Uw",
     "thumbnail": "https://i.ytimg.com/vi/Qt71j0tL_Uw/hqdefault.jpg",
-    "viewsGained": 17980723,
-    "likeCount": 55637,
+    "viewsGained": 18368018,
+    "likeCount": 58180,
     "sourceRank": 4,
     "sourceWindow": "48H",
     "sourceName": "TubeTrending Most Viewed New Shorts",
@@ -475,7 +586,8 @@
     "duration": 9,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "TjvGY8jiDSs",
@@ -486,9 +598,9 @@
     "category": "TubeTrending Shorts 48H",
     "shortsUrl": "https://www.youtube.com/shorts/TjvGY8jiDSs",
     "thumbnail": "https://i.ytimg.com/vi/TjvGY8jiDSs/hqdefault.jpg",
-    "viewsGained": 11215727,
-    "likeCount": 116026,
-    "sourceRank": 9,
+    "viewsGained": 11338798,
+    "likeCount": 117438,
+    "sourceRank": 8,
     "sourceWindow": "48H",
     "sourceName": "TubeTrending Most Viewed New Shorts",
     "sourceUrl": "https://www.tubetrending.com/?duration=shorts&lang=en",
@@ -508,7 +620,8 @@
     "duration": 16,
     "width": 1080,
     "height": 1920,
-    "aspectRatio": 0.5625
+    "aspectRatio": 0.5625,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "HN_eQ9NsfJQ",
@@ -519,9 +632,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/HN_eQ9NsfJQ",
     "thumbnail": "https://i.ytimg.com/vi/HN_eQ9NsfJQ/hqdefault.jpg",
-    "viewsGained": 10188852,
-    "likeCount": 27871,
-    "sourceRank": 11,
+    "viewsGained": 10287676,
+    "likeCount": 28187,
+    "sourceRank": 10,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+trend",
@@ -541,7 +654,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "a4t_7yq6svg",
@@ -552,8 +666,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/a4t_7yq6svg",
     "thumbnail": "https://i.ytimg.com/vi/a4t_7yq6svg/hqdefault.jpg",
-    "viewsGained": 689596,
-    "likeCount": 89687,
+    "viewsGained": 689891,
+    "likeCount": 89698,
     "sourceRank": 16,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 일본",
@@ -573,7 +687,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "WPaGBuTXcaA",
@@ -584,8 +699,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/WPaGBuTXcaA",
     "thumbnail": "https://i.ytimg.com/vi/WPaGBuTXcaA/hqdefault.jpg",
-    "viewsGained": 1071852,
-    "likeCount": 17401,
+    "viewsGained": 1074636,
+    "likeCount": 17452,
     "sourceRank": 11,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -606,7 +721,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "H5WBkUrqqB0",
@@ -617,8 +733,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/H5WBkUrqqB0",
     "thumbnail": "https://i.ytimg.com/vi/H5WBkUrqqB0/hqdefault.jpg",
-    "viewsGained": 721559,
-    "likeCount": 6529,
+    "viewsGained": 724480,
+    "likeCount": 6545,
     "sourceRank": 18,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -638,7 +754,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "4NP-4DCUwY4",
@@ -649,8 +766,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/4NP-4DCUwY4",
     "thumbnail": "https://i.ytimg.com/vi/4NP-4DCUwY4/hqdefault.jpg",
-    "viewsGained": 502054,
-    "likeCount": 8680,
+    "viewsGained": 502180,
+    "likeCount": 8683,
     "sourceRank": 22,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -670,7 +787,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "xQ3WZdFV0XI",
@@ -681,8 +799,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/xQ3WZdFV0XI",
     "thumbnail": "https://i.ytimg.com/vi/xQ3WZdFV0XI/hqdefault.jpg",
-    "viewsGained": 1721467,
-    "likeCount": 14102,
+    "viewsGained": 1721828,
+    "likeCount": 14109,
     "sourceRank": 4,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -702,7 +820,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "YSiQNyhP5Ww",
@@ -713,8 +832,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/YSiQNyhP5Ww",
     "thumbnail": "https://i.ytimg.com/vi/YSiQNyhP5Ww/hqdefault.jpg",
-    "viewsGained": 264371,
-    "likeCount": 7235,
+    "viewsGained": 264397,
+    "likeCount": 7236,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -733,7 +852,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "tcwl1CCiSXg",
@@ -744,8 +864,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/tcwl1CCiSXg",
     "thumbnail": "https://i.ytimg.com/vi/tcwl1CCiSXg/hqdefault.jpg",
-    "viewsGained": 105217,
-    "likeCount": 4095,
+    "viewsGained": 105494,
+    "likeCount": 4104,
     "sourceRank": 19,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -765,7 +885,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "oSWztWc5baQ",
@@ -776,7 +897,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/oSWztWc5baQ",
     "thumbnail": "https://i.ytimg.com/vi/oSWztWc5baQ/hqdefault.jpg",
-    "viewsGained": 252778,
+    "viewsGained": 252781,
     "likeCount": 819,
     "sourceRank": 16,
     "sourceWindow": "api-viewCount",
@@ -798,7 +919,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Pz_2eLh27xo",
@@ -809,8 +931,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/Pz_2eLh27xo",
     "thumbnail": "https://i.ytimg.com/vi/Pz_2eLh27xo/hqdefault.jpg",
-    "viewsGained": 138004,
-    "likeCount": 1250,
+    "viewsGained": 138155,
+    "likeCount": 1251,
     "sourceRank": 12,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 필리핀",
@@ -831,7 +953,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "9aSjLSHuoik",
@@ -842,8 +965,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/9aSjLSHuoik",
     "thumbnail": "https://i.ytimg.com/vi/9aSjLSHuoik/hqdefault.jpg",
-    "viewsGained": 337071,
-    "likeCount": 8651,
+    "viewsGained": 337581,
+    "likeCount": 8672,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 스페인",
@@ -862,7 +985,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "OJkRD457xNw",
@@ -873,8 +997,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/OJkRD457xNw",
     "thumbnail": "https://i.ytimg.com/vi/OJkRD457xNw/hqdefault.jpg",
-    "viewsGained": 1873182,
-    "likeCount": 8132,
+    "viewsGained": 1873717,
+    "likeCount": 8145,
     "sourceRank": 13,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 이탈리아",
@@ -894,7 +1018,8 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "isShort9x16": true
+    "isShort9x16": true,
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "YoJs0D09eyA",
@@ -967,9 +1092,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/SiHrA4XpKdI",
     "thumbnail": "https://i.ytimg.com/vi/SiHrA4XpKdI/hqdefault.jpg",
-    "viewsGained": 11801430,
-    "likeCount": 44345,
-    "sourceRank": 4,
+    "viewsGained": 11808715,
+    "likeCount": 44574,
+    "sourceRank": 3,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+trend",
@@ -990,7 +1115,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "FB7-3q-EPvA",
@@ -1001,7 +1126,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/FB7-3q-EPvA",
     "thumbnail": "https://i.ytimg.com/vi/FB7-3q-EPvA/hqdefault.jpg",
-    "viewsGained": 92224,
+    "viewsGained": 92225,
     "likeCount": 1086,
     "sourceRank": 31,
     "sourceWindow": "api-viewCount",
@@ -1024,7 +1149,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "a-IfQdLIESU",
@@ -1035,8 +1160,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/a-IfQdLIESU",
     "thumbnail": "https://i.ytimg.com/vi/a-IfQdLIESU/hqdefault.jpg",
-    "viewsGained": 86153416,
-    "likeCount": 555897,
+    "viewsGained": 86400645,
+    "likeCount": 559157,
     "sourceRank": 21,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -1056,7 +1181,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "prQXYhw-SUE",
@@ -1067,8 +1192,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/prQXYhw-SUE",
     "thumbnail": "https://i.ytimg.com/vi/prQXYhw-SUE/hqdefault.jpg",
-    "viewsGained": 47910472,
-    "likeCount": 676371,
+    "viewsGained": 48078260,
+    "likeCount": 678601,
     "sourceRank": 4,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -1087,7 +1212,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "o92mFDCXWDY",
@@ -1098,8 +1223,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/o92mFDCXWDY",
     "thumbnail": "https://i.ytimg.com/vi/o92mFDCXWDY/hqdefault.jpg",
-    "viewsGained": 26413874,
-    "likeCount": 370141,
+    "viewsGained": 26747761,
+    "likeCount": 376073,
     "sourceRank": 32,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -1117,7 +1242,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "jzedPcSvIy8",
@@ -1312,8 +1437,8 @@
     "category": "Sports",
     "shortsUrl": "https://www.youtube.com/shorts/JSsL0zD3ZWE",
     "thumbnail": "https://i.ytimg.com/vi/JSsL0zD3ZWE/hqdefault.jpg",
-    "viewsGained": 14148568,
-    "likeCount": 131924,
+    "viewsGained": 14155325,
+    "likeCount": 132023,
     "sourceRank": 34,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -1331,7 +1456,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "bSSgfAT_uS0",
@@ -1494,8 +1619,8 @@
     "category": "TubeTrending Shorts 48H",
     "shortsUrl": "https://www.youtube.com/shorts/n8EFZgTmF3M",
     "thumbnail": "https://i.ytimg.com/vi/n8EFZgTmF3M/hqdefault.jpg",
-    "viewsGained": 20760701,
-    "likeCount": 81880,
+    "viewsGained": 20761567,
+    "likeCount": 81884,
     "sourceRank": 2,
     "sourceWindow": "48H",
     "sourceName": "TubeTrending Most Viewed New Shorts",
@@ -1515,7 +1640,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "kxt97LCuqXs",
@@ -1557,7 +1682,7 @@
     "category": "TubeTrending Shorts 48H",
     "shortsUrl": "https://www.youtube.com/shorts/CZSPRpo5rlQ",
     "thumbnail": "https://i.ytimg.com/vi/CZSPRpo5rlQ/hqdefault.jpg",
-    "viewsGained": 24074202,
+    "viewsGained": 24151976,
     "likeCount": null,
     "sourceRank": 1,
     "sourceWindow": "48H",
@@ -1579,7 +1704,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "GdcXCzInkwQ",
@@ -1590,8 +1715,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/GdcXCzInkwQ",
     "thumbnail": "https://i.ytimg.com/vi/GdcXCzInkwQ/hqdefault.jpg",
-    "viewsGained": 890798,
-    "likeCount": 4874,
+    "viewsGained": 891780,
+    "likeCount": 4885,
     "sourceRank": 11,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
@@ -1612,7 +1737,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "AQeOpplUAIQ",
@@ -1623,8 +1748,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/AQeOpplUAIQ",
     "thumbnail": "https://i.ytimg.com/vi/AQeOpplUAIQ/hqdefault.jpg",
-    "viewsGained": 2615029,
-    "likeCount": 29029,
+    "viewsGained": 2615175,
+    "likeCount": 29038,
     "sourceRank": 18,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
@@ -1646,7 +1771,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "aVX650wO0nY",
@@ -1690,8 +1815,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/j7OIbxAfNqs",
     "thumbnail": "https://i.ytimg.com/vi/j7OIbxAfNqs/hqdefault.jpg",
-    "viewsGained": 150764,
-    "likeCount": 1078,
+    "viewsGained": 151133,
+    "likeCount": 1079,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 멕시코",
@@ -1713,7 +1838,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ukn5368BgII",
@@ -1724,8 +1849,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/ukn5368BgII",
     "thumbnail": "https://i.ytimg.com/vi/ukn5368BgII/hqdefault.jpg",
-    "viewsGained": 121920,
-    "likeCount": 1671,
+    "viewsGained": 122985,
+    "likeCount": 1677,
     "sourceRank": 20,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 스페인",
@@ -1746,7 +1871,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "CKXCTzAt5Rw",
@@ -1757,7 +1882,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/CKXCTzAt5Rw",
     "thumbnail": "https://i.ytimg.com/vi/CKXCTzAt5Rw/hqdefault.jpg",
-    "viewsGained": 54998,
+    "viewsGained": 55000,
     "likeCount": 1063,
     "sourceRank": 22,
     "sourceWindow": "api-viewCount",
@@ -1780,7 +1905,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "5_HtxAZZyas",
@@ -1851,7 +1976,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/LmQdtT21DsE",
     "thumbnail": "https://i.ytimg.com/vi/LmQdtT21DsE/hqdefault.jpg",
-    "viewsGained": 1939126,
+    "viewsGained": 1939289,
     "likeCount": null,
     "sourceRank": 28,
     "sourceWindow": "api-viewCount",
@@ -1873,7 +1998,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "wWiybw8l2pc",
@@ -1884,8 +2009,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/wWiybw8l2pc",
     "thumbnail": "https://i.ytimg.com/vi/wWiybw8l2pc/hqdefault.jpg",
-    "viewsGained": 128048973,
-    "likeCount": 495269,
+    "viewsGained": 128181942,
+    "likeCount": 495989,
     "sourceRank": 20,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -1903,7 +2028,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "xdhInOriq3U",
@@ -1914,8 +2039,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/xdhInOriq3U",
     "thumbnail": "https://i.ytimg.com/vi/xdhInOriq3U/hqdefault.jpg",
-    "viewsGained": 91198537,
-    "likeCount": 682709,
+    "viewsGained": 91505800,
+    "likeCount": 685593,
     "sourceRank": 25,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -1936,7 +2061,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "oRaVfDdhLyw",
@@ -1977,8 +2102,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/QAuQv2xu0vs",
     "thumbnail": "https://i.ytimg.com/vi/QAuQv2xu0vs/hqdefault.jpg",
-    "viewsGained": 53957313,
-    "likeCount": 165801,
+    "viewsGained": 54162513,
+    "likeCount": 166712,
     "sourceRank": 33,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -1996,7 +2121,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "xOhsDT1rAwo",
@@ -2007,8 +2132,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/xOhsDT1rAwo",
     "thumbnail": "https://i.ytimg.com/vi/xOhsDT1rAwo/hqdefault.jpg",
-    "viewsGained": 35645348,
-    "likeCount": 258671,
+    "viewsGained": 35691150,
+    "likeCount": 259840,
     "sourceRank": 22,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -2026,7 +2151,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "OQWn85i8hmk",
@@ -2069,8 +2194,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/SKSMgal19SE",
     "thumbnail": "https://i.ytimg.com/vi/SKSMgal19SE/hqdefault.jpg",
-    "viewsGained": 37662745,
-    "likeCount": 90217,
+    "viewsGained": 37735413,
+    "likeCount": 90515,
     "sourceRank": 47,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -2089,7 +2214,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "zP8t3pK9qi8",
@@ -2285,8 +2410,8 @@
     "category": "Sports",
     "shortsUrl": "https://www.youtube.com/shorts/pcKk-mR0Cr0",
     "thumbnail": "https://i.ytimg.com/vi/pcKk-mR0Cr0/hqdefault.jpg",
-    "viewsGained": 69060617,
-    "likeCount": 487215,
+    "viewsGained": 69263965,
+    "likeCount": 488396,
     "sourceRank": 9,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -2304,7 +2429,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "YxY_mmblDuU",
@@ -2315,7 +2440,7 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/YxY_mmblDuU",
     "thumbnail": "https://i.ytimg.com/vi/YxY_mmblDuU/hqdefault.jpg",
-    "viewsGained": 32909334,
+    "viewsGained": 32935345,
     "likeCount": null,
     "sourceRank": 38,
     "sourceWindow": "7D",
@@ -2334,7 +2459,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ykNHt2xfDDc",
@@ -2438,9 +2563,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/BL_RPxxUC7A",
     "thumbnail": "https://i.ytimg.com/vi/BL_RPxxUC7A/hqdefault.jpg",
-    "viewsGained": 3118011,
-    "likeCount": 19126,
-    "sourceRank": 6,
+    "viewsGained": 3118717,
+    "likeCount": 19131,
+    "sourceRank": 5,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
@@ -2460,7 +2585,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "kgN7wZXJjKU",
@@ -2471,9 +2596,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/kgN7wZXJjKU",
     "thumbnail": "https://i.ytimg.com/vi/kgN7wZXJjKU/hqdefault.jpg",
-    "viewsGained": 2284552,
-    "likeCount": 17091,
-    "sourceRank": 7,
+    "viewsGained": 2288595,
+    "likeCount": 17113,
+    "sourceRank": 6,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
@@ -2493,7 +2618,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "J5gJWkLJy58",
@@ -2504,8 +2629,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/J5gJWkLJy58",
     "thumbnail": "https://i.ytimg.com/vi/J5gJWkLJy58/hqdefault.jpg",
-    "viewsGained": 1616778,
-    "likeCount": 9533,
+    "viewsGained": 1627224,
+    "likeCount": 9597,
     "sourceRank": 9,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
@@ -2526,7 +2651,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "FtfgNd08FPg",
@@ -2605,8 +2730,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/UHu5nLF0NEM",
     "thumbnail": "https://i.ytimg.com/vi/UHu5nLF0NEM/hqdefault.jpg",
-    "viewsGained": 436995,
-    "likeCount": 4406,
+    "viewsGained": 438620,
+    "likeCount": 4411,
     "sourceRank": 5,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 독일",
@@ -2628,7 +2753,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "T6XHMGuDgfA",
@@ -2639,7 +2764,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/T6XHMGuDgfA",
     "thumbnail": "https://i.ytimg.com/vi/T6XHMGuDgfA/hqdefault.jpg",
-    "viewsGained": 231773,
+    "viewsGained": 231834,
     "likeCount": null,
     "sourceRank": 6,
     "sourceWindow": "api-viewCount",
@@ -2663,7 +2788,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ZcNR3y31Mnc",
@@ -2739,8 +2864,8 @@
     "category": "RedToolBox Top Shorts",
     "shortsUrl": "https://www.youtube.com/shorts/3lSPbCzlPn0",
     "thumbnail": "https://i.ytimg.com/vi/3lSPbCzlPn0/hqdefault.jpg",
-    "viewsGained": 35690108,
-    "likeCount": 186052,
+    "viewsGained": 35890871,
+    "likeCount": 187462,
     "sourceRank": 6,
     "sourceWindow": "daily",
     "sourceName": "RedToolBox Top Shorts",
@@ -2759,7 +2884,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "kZRevlT-uPA",
@@ -2830,9 +2955,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/xfaqtGEH7M4",
     "thumbnail": "https://i.ytimg.com/vi/xfaqtGEH7M4/hqdefault.jpg",
-    "viewsGained": 5839533,
-    "likeCount": 41614,
-    "sourceRank": 12,
+    "viewsGained": 5843800,
+    "likeCount": 41640,
+    "sourceRank": 11,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+trend",
@@ -2852,7 +2977,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ag6KBzrgIkA",
@@ -2897,8 +3022,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/3CWnbINv4Jc",
     "thumbnail": "https://i.ytimg.com/vi/3CWnbINv4Jc/hqdefault.jpg",
-    "viewsGained": 1743022,
-    "likeCount": 8577,
+    "viewsGained": 1744696,
+    "likeCount": 8589,
     "sourceRank": 9,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -2918,7 +3043,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "bmQy89GumsM",
@@ -2929,8 +3054,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/bmQy89GumsM",
     "thumbnail": "https://i.ytimg.com/vi/bmQy89GumsM/hqdefault.jpg",
-    "viewsGained": 114487553,
-    "likeCount": 616768,
+    "viewsGained": 114488759,
+    "likeCount": 616763,
     "sourceRank": 23,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -2949,7 +3074,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "9OnOhoGfhMQ",
@@ -3326,8 +3451,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/RHeR8rKc4bU",
     "thumbnail": "https://i.ytimg.com/vi/RHeR8rKc4bU/hqdefault.jpg",
-    "viewsGained": 123833599,
-    "likeCount": 664718,
+    "viewsGained": 123833761,
+    "likeCount": 664723,
     "sourceRank": 4,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -3347,7 +3472,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "nGs0xeO-mXY",
@@ -3388,8 +3513,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/Xz5rMtqEl4w",
     "thumbnail": "https://i.ytimg.com/vi/Xz5rMtqEl4w/hqdefault.jpg",
-    "viewsGained": 56090081,
-    "likeCount": 227452,
+    "viewsGained": 56148293,
+    "likeCount": 227695,
     "sourceRank": 33,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -3408,7 +3533,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Qq0yEkJAnFk",
@@ -3571,7 +3696,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "JgTr8SfUj38",
@@ -3582,8 +3707,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/JgTr8SfUj38",
     "thumbnail": "https://i.ytimg.com/vi/JgTr8SfUj38/hqdefault.jpg",
-    "viewsGained": 2857512,
-    "likeCount": 61084,
+    "viewsGained": 2864448,
+    "likeCount": 61224,
     "sourceRank": 4,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -3604,7 +3729,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "FiMXMHDpJrU",
@@ -3615,8 +3740,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/FiMXMHDpJrU",
     "thumbnail": "https://i.ytimg.com/vi/FiMXMHDpJrU/hqdefault.jpg",
-    "viewsGained": 3879191,
-    "likeCount": 20945,
+    "viewsGained": 3905780,
+    "likeCount": 21059,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -3637,7 +3762,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "8NIDnG6uMBM",
@@ -3648,8 +3773,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/8NIDnG6uMBM",
     "thumbnail": "https://i.ytimg.com/vi/8NIDnG6uMBM/hqdefault.jpg",
-    "viewsGained": 502976,
-    "likeCount": 4221,
+    "viewsGained": 503928,
+    "likeCount": 4224,
     "sourceRank": 24,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -3671,7 +3796,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "jvZjhLVSgx0",
@@ -3682,9 +3807,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/jvZjhLVSgx0",
     "thumbnail": "https://i.ytimg.com/vi/jvZjhLVSgx0/hqdefault.jpg",
-    "viewsGained": 1122033,
-    "likeCount": 11812,
-    "sourceRank": 17,
+    "viewsGained": 1127018,
+    "likeCount": 11889,
+    "sourceRank": 16,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 필리핀",
     "sourceUrl": "https://www.youtube.com/results?search_query=Philippines+trending+shorts+dance+music",
@@ -3704,7 +3829,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "NKB-t-vTTgo",
@@ -3715,8 +3840,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/NKB-t-vTTgo",
     "thumbnail": "https://i.ytimg.com/vi/NKB-t-vTTgo/hqdefault.jpg",
-    "viewsGained": 2051905,
-    "likeCount": 10388,
+    "viewsGained": 2071851,
+    "likeCount": 10461,
     "sourceRank": 7,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
@@ -3738,7 +3863,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "9M5XRvU0jQ4",
@@ -3926,7 +4051,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "tYyOH-PaYJs",
@@ -3937,8 +4062,8 @@
     "category": "Education",
     "shortsUrl": "https://www.youtube.com/shorts/tYyOH-PaYJs",
     "thumbnail": "https://i.ytimg.com/vi/tYyOH-PaYJs/hqdefault.jpg",
-    "viewsGained": 122706228,
-    "likeCount": 869273,
+    "viewsGained": 122913030,
+    "likeCount": 869299,
     "sourceRank": 9,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -3956,7 +4081,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "IAyncI0zb4I",
@@ -4335,8 +4460,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/ozEBioseaC8",
     "thumbnail": "https://i.ytimg.com/vi/ozEBioseaC8/hqdefault.jpg",
-    "viewsGained": 46488625,
-    "likeCount": 759472,
+    "viewsGained": 46644337,
+    "likeCount": 761164,
     "sourceRank": 25,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -4354,7 +4479,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "FRPzos4159I",
@@ -4365,8 +4490,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/FRPzos4159I",
     "thumbnail": "https://i.ytimg.com/vi/FRPzos4159I/hqdefault.jpg",
-    "viewsGained": 36688281,
-    "likeCount": 511658,
+    "viewsGained": 36773556,
+    "likeCount": 512383,
     "sourceRank": 31,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -4384,7 +4509,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "uKSCqPKc15Y",
@@ -4395,8 +4520,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/uKSCqPKc15Y",
     "thumbnail": "https://i.ytimg.com/vi/uKSCqPKc15Y/hqdefault.jpg",
-    "viewsGained": 32749543,
-    "likeCount": 305872,
+    "viewsGained": 32806184,
+    "likeCount": 306259,
     "sourceRank": 47,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -4414,7 +4539,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "agHhr2sz3EM",
@@ -4425,8 +4550,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/agHhr2sz3EM",
     "thumbnail": "https://i.ytimg.com/vi/agHhr2sz3EM/hqdefault.jpg",
-    "viewsGained": 27310193,
-    "likeCount": 260163,
+    "viewsGained": 27320731,
+    "likeCount": 260212,
     "sourceRank": 46,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -4445,7 +4570,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Uk2AC55oS2o",
@@ -4456,8 +4581,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/Uk2AC55oS2o",
     "thumbnail": "https://i.ytimg.com/vi/Uk2AC55oS2o/hqdefault.jpg",
-    "viewsGained": 34382461,
-    "likeCount": 139591,
+    "viewsGained": 34383969,
+    "likeCount": 139600,
     "sourceRank": 36,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -4476,7 +4601,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Ee2Cl72CtiI",
@@ -4487,8 +4612,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/Ee2Cl72CtiI",
     "thumbnail": "https://i.ytimg.com/vi/Ee2Cl72CtiI/hqdefault.jpg",
-    "viewsGained": 9522593,
-    "likeCount": 24529,
+    "viewsGained": 9645108,
+    "likeCount": 24944,
     "sourceRank": 2,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
@@ -4509,7 +4634,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "iweEiah9Nus",
@@ -4520,8 +4645,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/iweEiah9Nus",
     "thumbnail": "https://i.ytimg.com/vi/iweEiah9Nus/hqdefault.jpg",
-    "viewsGained": 382921,
-    "likeCount": 2325,
+    "viewsGained": 383078,
+    "likeCount": 2326,
     "sourceRank": 19,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 일본",
@@ -4542,7 +4667,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Cf8ABNB8mOM",
@@ -4587,8 +4712,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/LpLjyBU_aWw",
     "thumbnail": "https://i.ytimg.com/vi/LpLjyBU_aWw/hqdefault.jpg",
-    "viewsGained": 862545,
-    "likeCount": 5468,
+    "viewsGained": 873933,
+    "likeCount": 5523,
     "sourceRank": 20,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -4610,7 +4735,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "QTN592sjdxM",
@@ -4622,7 +4747,7 @@
     "shortsUrl": "https://www.youtube.com/shorts/QTN592sjdxM",
     "thumbnail": "https://i.ytimg.com/vi/QTN592sjdxM/hqdefault.jpg",
     "viewsGained": 244739,
-    "likeCount": 1367,
+    "likeCount": 1366,
     "sourceRank": 9,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -4644,7 +4769,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "smu3UEi-sDs",
@@ -4690,7 +4815,7 @@
     "thumbnail": "https://i.ytimg.com/vi/f1YP6StofFc/hqdefault.jpg",
     "viewsGained": 653938,
     "likeCount": 2492,
-    "sourceRank": 19,
+    "sourceRank": 18,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 필리핀",
     "sourceUrl": "https://www.youtube.com/results?search_query=Philippines+trending+shorts+dance+music",
@@ -4712,7 +4837,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "cdYe1zD0zrU",
@@ -4755,7 +4880,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/LOK1JuZyR6g",
     "thumbnail": "https://i.ytimg.com/vi/LOK1JuZyR6g/hqdefault.jpg",
-    "viewsGained": 72059,
+    "viewsGained": 72127,
     "likeCount": 311,
     "sourceRank": 1,
     "sourceWindow": "api-viewCount",
@@ -4778,7 +4903,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "mx_89Vcytag",
@@ -5439,8 +5564,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/Os-GOa9KWPA",
     "thumbnail": "https://i.ytimg.com/vi/Os-GOa9KWPA/hqdefault.jpg",
-    "viewsGained": 29612853,
-    "likeCount": 116801,
+    "viewsGained": 29650573,
+    "likeCount": 117076,
     "sourceRank": 1,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
@@ -5461,7 +5586,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ropLr6PVyWk",
@@ -5506,8 +5631,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/3FhJdXl8B4w",
     "thumbnail": "https://i.ytimg.com/vi/3FhJdXl8B4w/hqdefault.jpg",
-    "viewsGained": 2317144,
-    "likeCount": 10341,
+    "viewsGained": 2322053,
+    "likeCount": 10352,
     "sourceRank": 6,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
@@ -5529,7 +5654,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ICzmC96S_AI",
@@ -5540,8 +5665,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/ICzmC96S_AI",
     "thumbnail": "https://i.ytimg.com/vi/ICzmC96S_AI/hqdefault.jpg",
-    "viewsGained": 387626,
-    "likeCount": 2629,
+    "viewsGained": 388742,
+    "likeCount": 2635,
     "sourceRank": 18,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 일본",
@@ -5561,7 +5686,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "bshYjJkA_RA",
@@ -5572,8 +5697,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/bshYjJkA_RA",
     "thumbnail": "https://i.ytimg.com/vi/bshYjJkA_RA/hqdefault.jpg",
-    "viewsGained": 52360,
-    "likeCount": 3432,
+    "viewsGained": 52379,
+    "likeCount": 3434,
     "sourceRank": 22,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 일본",
@@ -5594,7 +5719,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "V2paH7-F3CM",
@@ -5639,8 +5764,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/KRTx6tt562A",
     "thumbnail": "https://i.ytimg.com/vi/KRTx6tt562A/hqdefault.jpg",
-    "viewsGained": 64286,
-    "likeCount": 1094,
+    "viewsGained": 64384,
+    "likeCount": 1095,
     "sourceRank": 9,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 독일",
@@ -5662,7 +5787,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "-Bc1xMhuZhI",
@@ -5775,8 +5900,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/s1COuzl3Ll4",
     "thumbnail": "https://i.ytimg.com/vi/s1COuzl3Ll4/hqdefault.jpg",
-    "viewsGained": 5221131,
-    "likeCount": 24492,
+    "viewsGained": 5225172,
+    "likeCount": 24534,
     "sourceRank": 1,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -5796,7 +5921,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "x0GWMy9R9bM",
@@ -5874,8 +5999,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/ixKm9w4Q5YY",
     "thumbnail": "https://i.ytimg.com/vi/ixKm9w4Q5YY/hqdefault.jpg",
-    "viewsGained": 190204,
-    "likeCount": 1473,
+    "viewsGained": 190433,
+    "likeCount": 1476,
     "sourceRank": 16,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 이탈리아",
@@ -5895,7 +6020,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "5H5ohFj4U-Q",
@@ -5940,9 +6065,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/NWFIthc65XA",
     "thumbnail": "https://i.ytimg.com/vi/NWFIthc65XA/hqdefault.jpg",
-    "viewsGained": 347164,
-    "likeCount": 3940,
-    "sourceRank": 24,
+    "viewsGained": 348239,
+    "likeCount": 3956,
+    "sourceRank": 23,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 필리핀",
     "sourceUrl": "https://www.youtube.com/results?search_query=Philippines+trending+shorts+dance+music",
@@ -5963,7 +6088,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "HYZlpWMabek",
@@ -6224,9 +6349,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/mZy8BJu7Wo4",
     "thumbnail": "https://i.ytimg.com/vi/mZy8BJu7Wo4/hqdefault.jpg",
-    "viewsGained": 7705046,
-    "likeCount": 41695,
-    "sourceRank": 8,
+    "viewsGained": 7706639,
+    "likeCount": 41764,
+    "sourceRank": 7,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+trend",
@@ -6246,7 +6371,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "dUCuDcYdX0I",
@@ -6489,8 +6614,8 @@
     "category": "Comedy",
     "shortsUrl": "https://www.youtube.com/shorts/i0kq8RV0anc",
     "thumbnail": "https://i.ytimg.com/vi/i0kq8RV0anc/hqdefault.jpg",
-    "viewsGained": 87819174,
-    "likeCount": 588946,
+    "viewsGained": 87831127,
+    "likeCount": 589248,
     "sourceRank": 27,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -6511,7 +6636,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "eHO_D_j0yeY",
@@ -6865,8 +6990,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/ZIg9ifRjWxY",
     "thumbnail": "https://i.ytimg.com/vi/ZIg9ifRjWxY/hqdefault.jpg",
-    "viewsGained": 73276784,
-    "likeCount": 504081,
+    "viewsGained": 73277085,
+    "likeCount": 504085,
     "sourceRank": 13,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -6884,7 +7009,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "XtAVBXKgKCc",
@@ -6895,8 +7020,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/XtAVBXKgKCc",
     "thumbnail": "https://i.ytimg.com/vi/XtAVBXKgKCc/hqdefault.jpg",
-    "viewsGained": 63860289,
-    "likeCount": 174741,
+    "viewsGained": 63864293,
+    "likeCount": 174761,
     "sourceRank": 23,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -6914,7 +7039,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "5X8G2P5p9QE",
@@ -6925,8 +7050,8 @@
     "category": "Sports",
     "shortsUrl": "https://www.youtube.com/shorts/5X8G2P5p9QE",
     "thumbnail": "https://i.ytimg.com/vi/5X8G2P5p9QE/hqdefault.jpg",
-    "viewsGained": 36193422,
-    "likeCount": 401130,
+    "viewsGained": 36203485,
+    "likeCount": 401191,
     "sourceRank": 28,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -6945,7 +7070,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "t_FMOmQQ-mI",
@@ -6956,8 +7081,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/t_FMOmQQ-mI",
     "thumbnail": "https://i.ytimg.com/vi/t_FMOmQQ-mI/hqdefault.jpg",
-    "viewsGained": 40246747,
-    "likeCount": 242407,
+    "viewsGained": 40252924,
+    "likeCount": 242431,
     "sourceRank": 41,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -6975,7 +7100,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "1an7hcOMqlM",
@@ -6986,7 +7111,7 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/1an7hcOMqlM",
     "thumbnail": "https://i.ytimg.com/vi/1an7hcOMqlM/hqdefault.jpg",
-    "viewsGained": 45244681,
+    "viewsGained": 45281529,
     "likeCount": null,
     "sourceRank": 20,
     "sourceWindow": "7D",
@@ -7007,7 +7132,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "KMnEvAXo7BU",
@@ -7115,8 +7240,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/tKJGu1PapbM",
     "thumbnail": "https://i.ytimg.com/vi/tKJGu1PapbM/hqdefault.jpg",
-    "viewsGained": 1511792,
-    "likeCount": 32117,
+    "viewsGained": 1515964,
+    "likeCount": 32215,
     "sourceRank": 14,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 일본",
@@ -7136,7 +7261,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "uksvwm6qsTk",
@@ -7147,8 +7272,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/uksvwm6qsTk",
     "thumbnail": "https://i.ytimg.com/vi/uksvwm6qsTk/hqdefault.jpg",
-    "viewsGained": 1100355,
-    "likeCount": 10890,
+    "viewsGained": 1103936,
+    "likeCount": 10948,
     "sourceRank": 1,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 독일",
@@ -7170,7 +7295,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "7h685HjFkR4",
@@ -7181,7 +7306,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/7h685HjFkR4",
     "thumbnail": "https://i.ytimg.com/vi/7h685HjFkR4/hqdefault.jpg",
-    "viewsGained": 3513396,
+    "viewsGained": 3527362,
     "likeCount": null,
     "sourceRank": 3,
     "sourceWindow": "api-viewCount",
@@ -7205,7 +7330,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "2JHT1gUnKVY",
@@ -7216,7 +7341,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/2JHT1gUnKVY",
     "thumbnail": "https://i.ytimg.com/vi/2JHT1gUnKVY/hqdefault.jpg",
-    "viewsGained": 241757,
+    "viewsGained": 242481,
     "likeCount": null,
     "sourceRank": 17,
     "sourceWindow": "api-viewCount",
@@ -7239,7 +7364,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "AnsR5QTgs6w",
@@ -7318,7 +7443,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/aMeV90moq3c",
     "thumbnail": "https://i.ytimg.com/vi/aMeV90moq3c/hqdefault.jpg",
-    "viewsGained": 84374,
+    "viewsGained": 84375,
     "likeCount": null,
     "sourceRank": 17,
     "sourceWindow": "api-viewCount",
@@ -7342,7 +7467,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "tmmVfeFdISY",
@@ -7812,8 +7937,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/VzqH_zcNPxE",
     "thumbnail": "https://i.ytimg.com/vi/VzqH_zcNPxE/hqdefault.jpg",
-    "viewsGained": 96846690,
-    "likeCount": 1120827,
+    "viewsGained": 96886088,
+    "likeCount": 1121741,
     "sourceRank": 12,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -7833,7 +7958,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "7KUxH30PtME",
@@ -7844,8 +7969,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/7KUxH30PtME",
     "thumbnail": "https://i.ytimg.com/vi/7KUxH30PtME/hqdefault.jpg",
-    "viewsGained": 100777494,
-    "likeCount": 657689,
+    "viewsGained": 100895150,
+    "likeCount": 658951,
     "sourceRank": 18,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -7864,7 +7989,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Gj0Ud0JeILY",
@@ -7875,8 +8000,8 @@
     "category": "Gaming",
     "shortsUrl": "https://www.youtube.com/shorts/Gj0Ud0JeILY",
     "thumbnail": "https://i.ytimg.com/vi/Gj0Ud0JeILY/hqdefault.jpg",
-    "viewsGained": 28521572,
-    "likeCount": 109660,
+    "viewsGained": 28527690,
+    "likeCount": 109696,
     "sourceRank": 49,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -7894,7 +8019,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "jV-fTHgKU6Y",
@@ -8064,8 +8189,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/SLkFYc06Iic",
     "thumbnail": "https://i.ytimg.com/vi/SLkFYc06Iic/hqdefault.jpg",
-    "viewsGained": 1473898,
-    "likeCount": 40612,
+    "viewsGained": 1484642,
+    "likeCount": 40985,
     "sourceRank": 10,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -8086,7 +8211,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "4oIvGBcuLsM",
@@ -8097,7 +8222,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/4oIvGBcuLsM",
     "thumbnail": "https://i.ytimg.com/vi/4oIvGBcuLsM/hqdefault.jpg",
-    "viewsGained": 189358,
+    "viewsGained": 189400,
     "likeCount": 1786,
     "sourceRank": 2,
     "sourceWindow": "api-viewCount",
@@ -8119,7 +8244,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "EwIIZ_L8WZ4",
@@ -8130,8 +8255,8 @@
     "category": "People & Blogs",
     "shortsUrl": "https://www.youtube.com/shorts/EwIIZ_L8WZ4",
     "thumbnail": "https://i.ytimg.com/vi/EwIIZ_L8WZ4/hqdefault.jpg",
-    "viewsGained": 33346266,
-    "likeCount": 372082,
+    "viewsGained": 33379800,
+    "likeCount": 372253,
     "sourceRank": 45,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -8149,7 +8274,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "XXHy8BMYBlc",
@@ -8340,8 +8465,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/8lgTWMfXQVw",
     "thumbnail": "https://i.ytimg.com/vi/8lgTWMfXQVw/hqdefault.jpg",
-    "viewsGained": 3376829,
-    "likeCount": 29990,
+    "viewsGained": 3377727,
+    "likeCount": 29997,
     "sourceRank": 19,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -8362,7 +8487,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "UebkIydS2mA",
@@ -9121,8 +9246,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/XtDnS4Jd2gk",
     "thumbnail": "https://i.ytimg.com/vi/XtDnS4Jd2gk/hqdefault.jpg",
-    "viewsGained": 392241,
-    "likeCount": 1878,
+    "viewsGained": 392531,
+    "likeCount": 1881,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 이탈리아",
@@ -9143,7 +9268,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "jv21mKNPqCg",
@@ -9276,9 +9401,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/JFJuWhcrsdk",
     "thumbnail": "https://i.ytimg.com/vi/JFJuWhcrsdk/hqdefault.jpg",
-    "viewsGained": 9282231,
-    "likeCount": 97842,
-    "sourceRank": 5,
+    "viewsGained": 9285522,
+    "likeCount": 97890,
+    "sourceRank": 4,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+trend",
@@ -9298,7 +9423,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "RkGg0c87-rE",
@@ -9409,8 +9534,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/vGCqRzuVPaw",
     "thumbnail": "https://i.ytimg.com/vi/vGCqRzuVPaw/hqdefault.jpg",
-    "viewsGained": 95015,
-    "likeCount": 568,
+    "viewsGained": 95122,
+    "likeCount": 571,
     "sourceRank": 30,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -9431,7 +9556,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "laz5TnISH8E",
@@ -10024,9 +10149,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/tHpa0ruwGMg",
     "thumbnail": "https://i.ytimg.com/vi/tHpa0ruwGMg/hqdefault.jpg",
-    "viewsGained": 1197732,
+    "viewsGained": 1197746,
     "likeCount": 3685,
-    "sourceRank": 12,
+    "sourceRank": 10,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
@@ -10046,7 +10171,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "0c2qDf0B3fo",
@@ -10245,8 +10370,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/Y-LvERhFgwI",
     "thumbnail": "https://i.ytimg.com/vi/Y-LvERhFgwI/hqdefault.jpg",
-    "viewsGained": 9288450,
-    "likeCount": 87122,
+    "viewsGained": 9298911,
+    "likeCount": 87198,
     "sourceRank": 13,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -10267,7 +10392,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "gIxjC16XVg8",
@@ -10278,8 +10403,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/gIxjC16XVg8",
     "thumbnail": "https://i.ytimg.com/vi/gIxjC16XVg8/hqdefault.jpg",
-    "viewsGained": 41109354,
-    "likeCount": 244727,
+    "viewsGained": 41163999,
+    "likeCount": 245401,
     "sourceRank": 46,
     "sourceWindow": "24H",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -10297,7 +10422,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "k_XF0iu1avc",
@@ -10829,8 +10954,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/L3UMoHkewSY",
     "thumbnail": "https://i.ytimg.com/vi/L3UMoHkewSY/hqdefault.jpg",
-    "viewsGained": 152518,
-    "likeCount": 1558,
+    "viewsGained": 152775,
+    "likeCount": 1559,
     "sourceRank": 11,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 필리핀",
@@ -10852,7 +10977,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "BakkvCSbXH8",
@@ -10896,8 +11021,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/kL1B9L0XKQA",
     "thumbnail": "https://i.ytimg.com/vi/kL1B9L0XKQA/hqdefault.jpg",
-    "viewsGained": 1994740,
-    "likeCount": 33003,
+    "viewsGained": 1997887,
+    "likeCount": 33057,
     "sourceRank": 8,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -10918,7 +11043,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "eoINLe_CoOU",
@@ -11028,9 +11153,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/WvdrEI-rV7c",
     "thumbnail": "https://i.ytimg.com/vi/WvdrEI-rV7c/hqdefault.jpg",
-    "viewsGained": 460856,
-    "likeCount": 2464,
-    "sourceRank": 22,
+    "viewsGained": 461132,
+    "likeCount": 2468,
+    "sourceRank": 21,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 필리핀",
     "sourceUrl": "https://www.youtube.com/results?search_query=Philippines+trending+shorts+dance+music",
@@ -11052,7 +11177,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "mV6iSULA4Is",
@@ -11085,7 +11210,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "RfeTQqJPA7M",
@@ -11130,8 +11255,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/lSQRYcSo_pQ",
     "thumbnail": "https://i.ytimg.com/vi/lSQRYcSo_pQ/hqdefault.jpg",
-    "viewsGained": 102365,
-    "likeCount": 375,
+    "viewsGained": 102434,
+    "likeCount": 376,
     "sourceRank": 6,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 베트남",
@@ -11153,7 +11278,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "wRaBJ8_XQYs",
@@ -11289,8 +11414,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/mai0ITitSIc",
     "thumbnail": "https://i.ytimg.com/vi/mai0ITitSIc/hqdefault.jpg",
-    "viewsGained": 3534298,
-    "likeCount": 63577,
+    "viewsGained": 3539479,
+    "likeCount": 63633,
     "sourceRank": 16,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -11313,7 +11438,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "2p5QVMHDgvI",
@@ -11936,8 +12061,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/OzoEG4xi7qI",
     "thumbnail": "https://i.ytimg.com/vi/OzoEG4xi7qI/hqdefault.jpg",
-    "viewsGained": 773217,
-    "likeCount": 8091,
+    "viewsGained": 774947,
+    "likeCount": 8117,
     "sourceRank": 1,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 멕시코",
@@ -11959,7 +12084,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "QEyrxxZMMUE",
@@ -12038,7 +12163,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/7MmQ32ftCtY",
     "thumbnail": "https://i.ytimg.com/vi/7MmQ32ftCtY/hqdefault.jpg",
-    "viewsGained": 842650,
+    "viewsGained": 843286,
     "likeCount": null,
     "sourceRank": 19,
     "sourceWindow": "api-viewCount",
@@ -12060,7 +12185,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Z9_RGXZOZXI",
@@ -12238,8 +12363,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/HCuGH5KojC0",
     "thumbnail": "https://i.ytimg.com/vi/HCuGH5KojC0/hqdefault.jpg",
-    "viewsGained": 346199,
-    "likeCount": 2462,
+    "viewsGained": 346324,
+    "likeCount": 2463,
     "sourceRank": 2,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 베트남",
@@ -12260,7 +12385,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "aQodXerXDfc",
@@ -13037,8 +13162,8 @@
     "category": "RedToolBox Top Shorts",
     "shortsUrl": "https://www.youtube.com/shorts/PrsGg8k4U4s",
     "thumbnail": "https://i.ytimg.com/vi/PrsGg8k4U4s/hqdefault.jpg",
-    "viewsGained": 105020666,
-    "likeCount": 622254,
+    "viewsGained": 105169839,
+    "likeCount": 623317,
     "sourceRank": 10,
     "sourceWindow": "weekly",
     "sourceName": "RedToolBox Top Shorts",
@@ -13057,7 +13182,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ewby_g3uIG8",
@@ -13068,9 +13193,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/ewby_g3uIG8",
     "thumbnail": "https://i.ytimg.com/vi/ewby_g3uIG8/hqdefault.jpg",
-    "viewsGained": 1843760,
-    "likeCount": 34366,
-    "sourceRank": 8,
+    "viewsGained": 1843890,
+    "likeCount": 34373,
+    "sourceRank": 7,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
@@ -13091,7 +13216,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "wc5UzV3TIis",
@@ -13236,8 +13361,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/Wkg_JHsFBuU",
     "thumbnail": "https://i.ytimg.com/vi/Wkg_JHsFBuU/hqdefault.jpg",
-    "viewsGained": 3077694,
-    "likeCount": 24523,
+    "viewsGained": 3077820,
+    "likeCount": 24522,
     "sourceRank": 5,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -13260,7 +13385,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "XG3x1QC4PNs",
@@ -13271,8 +13396,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/XG3x1QC4PNs",
     "thumbnail": "https://i.ytimg.com/vi/XG3x1QC4PNs/hqdefault.jpg",
-    "viewsGained": 1034698,
-    "likeCount": 6892,
+    "viewsGained": 1035382,
+    "likeCount": 6904,
     "sourceRank": 5,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -13294,7 +13419,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "_TGvvenjK-8",
@@ -13305,8 +13430,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/_TGvvenjK-8",
     "thumbnail": "https://i.ytimg.com/vi/_TGvvenjK-8/hqdefault.jpg",
-    "viewsGained": 483636,
-    "likeCount": 11978,
+    "viewsGained": 483641,
+    "likeCount": 11980,
     "sourceRank": 8,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -13327,7 +13452,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "GX2Uf9N7Tzg",
@@ -13338,8 +13463,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/GX2Uf9N7Tzg",
     "thumbnail": "https://i.ytimg.com/vi/GX2Uf9N7Tzg/hqdefault.jpg",
-    "viewsGained": 706304,
-    "likeCount": 6015,
+    "viewsGained": 706764,
+    "likeCount": 6021,
     "sourceRank": 6,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -13361,7 +13486,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "XL14IbiWnko",
@@ -13406,7 +13531,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/CA_GU71rE9U",
     "thumbnail": "https://i.ytimg.com/vi/CA_GU71rE9U/hqdefault.jpg",
-    "viewsGained": 125773,
+    "viewsGained": 125841,
     "likeCount": 719,
     "sourceRank": 18,
     "sourceWindow": "api-viewCount",
@@ -13429,7 +13554,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "wByeY-qvkZY",
@@ -13440,8 +13565,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/wByeY-qvkZY",
     "thumbnail": "https://i.ytimg.com/vi/wByeY-qvkZY/hqdefault.jpg",
-    "viewsGained": 313800,
-    "likeCount": 5381,
+    "viewsGained": 314314,
+    "likeCount": 5389,
     "sourceRank": 2,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 스페인",
@@ -13461,7 +13586,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "_c2l-fi4zCI",
@@ -13472,8 +13597,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/_c2l-fi4zCI",
     "thumbnail": "https://i.ytimg.com/vi/_c2l-fi4zCI/hqdefault.jpg",
-    "viewsGained": 402699,
-    "likeCount": 11574,
+    "viewsGained": 402767,
+    "likeCount": 11575,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 베트남",
@@ -13493,7 +13618,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "jcrNNudt8Mo",
@@ -13804,9 +13929,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/P4RExAjEHkI",
     "thumbnail": "https://i.ytimg.com/vi/P4RExAjEHkI/hqdefault.jpg",
-    "viewsGained": 9381360,
-    "likeCount": 35476,
-    "sourceRank": 9,
+    "viewsGained": 9384094,
+    "likeCount": 35493,
+    "sourceRank": 8,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+trend",
@@ -13826,7 +13951,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "KJs6DWBl2IQ",
@@ -14420,8 +14545,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/qaD9VmBFQZ8",
     "thumbnail": "https://i.ytimg.com/vi/qaD9VmBFQZ8/hqdefault.jpg",
-    "viewsGained": 3143394,
-    "likeCount": 77631,
+    "viewsGained": 3143524,
+    "likeCount": 77632,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
@@ -14443,7 +14568,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Ostosd90eRM",
@@ -14519,8 +14644,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/CR3IkplH18U",
     "thumbnail": "https://i.ytimg.com/vi/CR3IkplH18U/hqdefault.jpg",
-    "viewsGained": 1024944,
-    "likeCount": 12619,
+    "viewsGained": 1027190,
+    "likeCount": 12631,
     "sourceRank": 12,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -14541,7 +14666,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "5ZfCSe4EmtA",
@@ -14587,7 +14712,7 @@
     "shortsUrl": "https://www.youtube.com/shorts/0nJMVVUeypg",
     "thumbnail": "https://i.ytimg.com/vi/0nJMVVUeypg/hqdefault.jpg",
     "viewsGained": 1866357,
-    "likeCount": 2183,
+    "likeCount": 2187,
     "sourceRank": 23,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 브라질",
@@ -14609,7 +14734,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Vgv9YkdtjPA",
@@ -14770,8 +14895,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/NvAi-o-4ISY",
     "thumbnail": "https://i.ytimg.com/vi/NvAi-o-4ISY/hqdefault.jpg",
-    "viewsGained": 7651320,
-    "likeCount": 43591,
+    "viewsGained": 7651707,
+    "likeCount": 43607,
     "sourceRank": 26,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -14793,7 +14918,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ENb8KouVsPM",
@@ -15425,7 +15550,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/rM25664ctz4",
     "thumbnail": "https://i.ytimg.com/vi/rM25664ctz4/hqdefault.jpg",
-    "viewsGained": 154365,
+    "viewsGained": 154383,
     "likeCount": 1531,
     "sourceRank": 11,
     "sourceWindow": "api-viewCount",
@@ -15447,7 +15572,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "2ezZO1ws4T4",
@@ -15458,8 +15583,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/2ezZO1ws4T4",
     "thumbnail": "https://i.ytimg.com/vi/2ezZO1ws4T4/hqdefault.jpg",
-    "viewsGained": 375366,
-    "likeCount": 5651,
+    "viewsGained": 376965,
+    "likeCount": 5658,
     "sourceRank": 19,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 프랑스",
@@ -15479,7 +15604,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ACPdF0i-TDI",
@@ -18048,17 +18173,17 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/f-qrOA2GbhM",
     "thumbnail": "https://i.ytimg.com/vi/f-qrOA2GbhM/hqdefault.jpg",
-    "viewsGained": 6390195,
-    "likeCount": 31671,
-    "sourceRank": 13,
+    "viewsGained": 6390984,
+    "likeCount": 31681,
+    "sourceRank": 12,
     "sourceWindow": "api-viewCount",
-    "sourceName": "YouTube Data API - 브라질",
-    "sourceUrl": "https://www.youtube.com/results?search_query=Brazil+dance+challenge+shorts+funk",
+    "sourceName": "YouTube Data API - 글로벌",
+    "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+trend",
     "collectedAt": "2026-12-09T15:01:07+09:00",
     "publishedAt": "2026-12-06",
     "matchNotes": [
       "source: YouTube Data API v3",
-      "api query: Brazil dance challenge shorts funk",
+      "api query: #shorts dance challenge music trend",
       "official search and video metadata",
       "api short-duration shorts candidate",
       "core keyword: challenge, dance",
@@ -18071,7 +18196,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "HGiXxFl77uM",
@@ -19238,7 +19363,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/ZA7Ei36eOwc",
     "thumbnail": "https://i.ytimg.com/vi/ZA7Ei36eOwc/hqdefault.jpg",
-    "viewsGained": 103247,
+    "viewsGained": 103273,
     "likeCount": null,
     "sourceRank": 17,
     "sourceWindow": "api-viewCount",
@@ -19261,7 +19386,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "BvKdz_8x-EE",
@@ -19623,7 +19748,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/thU9M2Bb8pc",
     "thumbnail": "https://i.ytimg.com/vi/thU9M2Bb8pc/hqdefault.jpg",
-    "viewsGained": 1572817,
+    "viewsGained": 1572940,
     "likeCount": null,
     "sourceRank": 15,
     "sourceWindow": "api-viewCount",
@@ -19647,7 +19772,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "SGT76iqUPjY",
@@ -19862,8 +19987,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/6ti8KgLY1uI",
     "thumbnail": "https://i.ytimg.com/vi/6ti8KgLY1uI/hqdefault.jpg",
-    "viewsGained": 184188,
-    "likeCount": 5562,
+    "viewsGained": 184374,
+    "likeCount": 5567,
     "sourceRank": 13,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 알제리",
@@ -19885,7 +20010,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "bhyxhJJDlIg",
@@ -20736,9 +20861,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/T7cE_YhnqkI",
     "thumbnail": "https://i.ytimg.com/vi/T7cE_YhnqkI/hqdefault.jpg",
-    "viewsGained": 3949131,
-    "likeCount": 13339,
-    "sourceRank": 5,
+    "viewsGained": 3949147,
+    "likeCount": 13340,
+    "sourceRank": 4,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
@@ -20759,7 +20884,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "gDLyOQTig9Q",
@@ -20770,8 +20895,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/gDLyOQTig9Q",
     "thumbnail": "https://i.ytimg.com/vi/gDLyOQTig9Q/hqdefault.jpg",
-    "viewsGained": 3638946,
-    "likeCount": 26557,
+    "viewsGained": 3639053,
+    "likeCount": 26567,
     "sourceRank": 17,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
@@ -20793,7 +20918,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "HQ-ol_jr-b8",
@@ -20871,8 +20996,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/WfwHcHiLy7c",
     "thumbnail": "https://i.ytimg.com/vi/WfwHcHiLy7c/hqdefault.jpg",
-    "viewsGained": 771325,
-    "likeCount": 2908,
+    "viewsGained": 771495,
+    "likeCount": 2911,
     "sourceRank": 14,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -20894,7 +21019,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "-MPzDWEMK28",
@@ -20905,8 +21030,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/-MPzDWEMK28",
     "thumbnail": "https://i.ytimg.com/vi/-MPzDWEMK28/hqdefault.jpg",
-    "viewsGained": 298989,
-    "likeCount": 745,
+    "viewsGained": 299474,
+    "likeCount": 746,
     "sourceRank": 10,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -20926,7 +21051,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "66hrD729CxI",
@@ -21271,8 +21396,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/1q7k6eMe8AY",
     "thumbnail": "https://i.ytimg.com/vi/1q7k6eMe8AY/hqdefault.jpg",
-    "viewsGained": 3312977,
-    "likeCount": 29169,
+    "viewsGained": 3313866,
+    "likeCount": 29185,
     "sourceRank": 18,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -21293,7 +21418,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "xzT9450hdiA",
@@ -21957,9 +22082,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/6iy6YEEf_ts",
     "thumbnail": "https://i.ytimg.com/vi/6iy6YEEf_ts/hqdefault.jpg",
-    "viewsGained": 4172005,
+    "viewsGained": 4172060,
     "likeCount": 16717,
-    "sourceRank": 4,
+    "sourceRank": 3,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
@@ -21980,7 +22105,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "nvpJe3RgtI8",
@@ -22092,9 +22217,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/PHS8CdnK4Sw",
     "thumbnail": "https://i.ytimg.com/vi/PHS8CdnK4Sw/hqdefault.jpg",
-    "viewsGained": 446250,
-    "likeCount": 3160,
-    "sourceRank": 21,
+    "viewsGained": 446315,
+    "likeCount": 3161,
+    "sourceRank": 20,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 필리핀",
     "sourceUrl": "https://www.youtube.com/results?search_query=Philippines+trending+shorts+dance+music",
@@ -22116,7 +22241,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "D4lpqfvQ4VE",
@@ -22193,8 +22318,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/Snd7cKqq83g",
     "thumbnail": "https://i.ytimg.com/vi/Snd7cKqq83g/hqdefault.jpg",
-    "viewsGained": 287489,
-    "likeCount": 5488,
+    "viewsGained": 287571,
+    "likeCount": 5487,
     "sourceRank": 18,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 스페인",
@@ -22216,7 +22341,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "OAfkLRlQ2Oc",
@@ -23160,9 +23285,9 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/mt63EFpSyMQ",
     "thumbnail": "https://i.ytimg.com/vi/mt63EFpSyMQ/hqdefault.jpg",
-    "viewsGained": 2106103,
-    "likeCount": 12005,
-    "sourceRank": 9,
+    "viewsGained": 2106155,
+    "likeCount": 12004,
+    "sourceRank": 8,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 대한민국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+%EB%8C%84%EC%8A%A4+%EC%9D%8C%EC%95%85+%EC%B1%8C%EB%A6%B0%EC%A7%80",
@@ -23183,7 +23308,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "WKSGB_iI1PM",
@@ -23282,7 +23407,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "XqOQS0dIKSY",
@@ -23965,8 +24090,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/hhL0Ag7cx5c",
     "thumbnail": "https://i.ytimg.com/vi/hhL0Ag7cx5c/hqdefault.jpg",
-    "viewsGained": 2682321,
-    "likeCount": 16523,
+    "viewsGained": 2684109,
+    "likeCount": 16556,
     "sourceRank": 3,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 인도네시아",
@@ -23988,7 +24113,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "JlaCCQFO1tw",
@@ -24064,8 +24189,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/8gfqbXfuz5Q",
     "thumbnail": "https://i.ytimg.com/vi/8gfqbXfuz5Q/hqdefault.jpg",
-    "viewsGained": 2224763,
-    "likeCount": 33974,
+    "viewsGained": 2225405,
+    "likeCount": 33984,
     "sourceRank": 1,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 베트남",
@@ -24086,7 +24211,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "S5EGde18XGc",
@@ -24281,8 +24406,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/sLs-a_inqVg",
     "thumbnail": "https://i.ytimg.com/vi/sLs-a_inqVg/hqdefault.jpg",
-    "viewsGained": 26520008,
-    "likeCount": 326217,
+    "viewsGained": 26520301,
+    "likeCount": 326229,
     "sourceRank": 2,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -24304,7 +24429,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "k4zrIMtpO2A",
@@ -24315,8 +24440,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/k4zrIMtpO2A",
     "thumbnail": "https://i.ytimg.com/vi/k4zrIMtpO2A/hqdefault.jpg",
-    "viewsGained": 17743423,
-    "likeCount": 108377,
+    "viewsGained": 17744530,
+    "likeCount": 108423,
     "sourceRank": 25,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -24338,7 +24463,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "cLTakjQlucc",
@@ -26860,8 +26985,8 @@
     "category": "RedToolBox Top Shorts",
     "shortsUrl": "https://www.youtube.com/shorts/3T6JD56kMRk",
     "thumbnail": "https://i.ytimg.com/vi/3T6JD56kMRk/hqdefault.jpg",
-    "viewsGained": 142319641,
-    "likeCount": 933215,
+    "viewsGained": 142503613,
+    "likeCount": 934724,
     "sourceRank": 9,
     "sourceWindow": "weekly",
     "sourceName": "RedToolBox Top Shorts",
@@ -26880,7 +27005,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "Gk2af4R_05w",
@@ -35789,8 +35914,8 @@
     "category": "RedToolBox Top Shorts",
     "shortsUrl": "https://www.youtube.com/shorts/1IccxK9b2P0",
     "thumbnail": "https://i.ytimg.com/vi/1IccxK9b2P0/hqdefault.jpg",
-    "viewsGained": 155860850,
-    "likeCount": 832830,
+    "viewsGained": 155888525,
+    "likeCount": 832964,
     "sourceRank": 8,
     "sourceWindow": "monthly",
     "sourceName": "RedToolBox Top Shorts",
@@ -35809,7 +35934,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "9hdh6RYk_Hk",
@@ -36301,7 +36426,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "1PDuNDFd7YI",
@@ -37361,7 +37486,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "af9WtRvwGx4",
@@ -38537,8 +38662,8 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/N7TNAWOJBuE",
     "thumbnail": "https://i.ytimg.com/vi/N7TNAWOJBuE/hqdefault.jpg",
-    "viewsGained": 4814197,
-    "likeCount": 70209,
+    "viewsGained": 4816414,
+    "likeCount": 70237,
     "sourceRank": 27,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 글로벌",
@@ -38560,7 +38685,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "nLblSXpPGwc",
@@ -38639,7 +38764,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/uy6I02oMG0k",
     "thumbnail": "https://i.ytimg.com/vi/uy6I02oMG0k/hqdefault.jpg",
-    "viewsGained": 178682,
+    "viewsGained": 178783,
     "likeCount": null,
     "sourceRank": 29,
     "sourceWindow": "api-viewCount",
@@ -38663,7 +38788,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "aolMYYxgW34",
@@ -38698,7 +38823,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "PyqIaOFLtEI",
@@ -38809,7 +38934,7 @@
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/dGnYtNDVhzs",
     "thumbnail": "https://i.ytimg.com/vi/dGnYtNDVhzs/hqdefault.jpg",
-    "viewsGained": 78394,
+    "viewsGained": 78398,
     "likeCount": 310,
     "sourceRank": 8,
     "sourceWindow": "api-viewCount",
@@ -38832,7 +38957,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "9f-sUNhGCNw",
@@ -41205,7 +41330,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "mErD6REd0MQ",
@@ -42878,8 +43003,8 @@
     "category": "RedToolBox Top Shorts",
     "shortsUrl": "https://www.youtube.com/shorts/lQc3pfXiFA8",
     "thumbnail": "https://i.ytimg.com/vi/lQc3pfXiFA8/hqdefault.jpg",
-    "viewsGained": 140392799,
-    "likeCount": 858579,
+    "viewsGained": 140393371,
+    "likeCount": 858582,
     "sourceRank": 9,
     "sourceWindow": "monthly",
     "sourceName": "RedToolBox Top Shorts",
@@ -42898,7 +43023,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "friwdO_FIb0",
@@ -44195,7 +44320,7 @@
     "shortsUrl": "https://www.youtube.com/shorts/a77-j6ncKNs",
     "thumbnail": "https://i.ytimg.com/vi/a77-j6ncKNs/hqdefault.jpg",
     "viewsGained": 9860930,
-    "likeCount": 5689,
+    "likeCount": 5688,
     "sourceRank": 8,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
@@ -44217,7 +44342,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "lyrnbo5neFw",
@@ -45673,7 +45798,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "mFvbx5yun9Q",
@@ -64883,7 +65008,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "ALMrTeA9CmU",
@@ -70406,13 +70531,13 @@
     "shortsUrl": "https://www.youtube.com/shorts/8S9K4r7V6Nk",
     "thumbnail": "https://i.ytimg.com/vi/8S9K4r7V6Nk/hqdefault.jpg",
     "viewsGained": 2395112,
-    "likeCount": 14254,
+    "likeCount": 15658,
     "sourceRank": 11,
     "sourceWindow": "api-viewCount",
     "sourceName": "YouTube Data API - 미국",
     "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+dance+challenge+music+USA",
     "collectedAt": "2026-11-12T10:51:20+09:00",
-    "publishedAt": "2026-12-14",
+    "publishedAt": "2026-12-22",
     "matchNotes": [
       "source: YouTube Data API v3",
       "api query: #shorts dance challenge music USA",
@@ -70422,12 +70547,12 @@
       "shorts text signal",
       "manual visual/audio check recommended"
     ],
-    "duration": 23,
+    "duration": 31,
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "NyeQqyfbedU",
@@ -71168,8 +71293,8 @@
     "category": "RedToolBox Top Shorts",
     "shortsUrl": "https://www.youtube.com/shorts/CqJ3ne3FxaI",
     "thumbnail": "https://i.ytimg.com/vi/CqJ3ne3FxaI/hqdefault.jpg",
-    "viewsGained": 497728008,
-    "likeCount": 2502747,
+    "viewsGained": 497917299,
+    "likeCount": 2503915,
     "sourceRank": 6,
     "sourceWindow": "weekly",
     "sourceName": "RedToolBox Top Shorts",
@@ -71188,7 +71313,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "o1ZlWEla_1E",
@@ -76194,8 +76319,8 @@
     "category": "RedToolBox Top Shorts",
     "shortsUrl": "https://www.youtube.com/shorts/anaZZ8MJ3k8",
     "thumbnail": "https://i.ytimg.com/vi/anaZZ8MJ3k8/hqdefault.jpg",
-    "viewsGained": 264557245,
-    "likeCount": 1905425,
+    "viewsGained": 264594094,
+    "likeCount": 1906051,
     "sourceRank": 10,
     "sourceWindow": "monthly",
     "sourceName": "RedToolBox Top Shorts",
@@ -76214,7 +76339,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "orbNiULu_t0",
@@ -170962,7 +171087,7 @@
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "inPS4Z32lvo",
@@ -316327,8 +316452,8 @@
     "category": "Entertainment",
     "shortsUrl": "https://www.youtube.com/shorts/4FojoeZyR-c",
     "thumbnail": "https://i.ytimg.com/vi/4FojoeZyR-c/hqdefault.jpg",
-    "viewsGained": 104406288,
-    "likeCount": 1098097,
+    "viewsGained": 104433996,
+    "likeCount": 1098337,
     "sourceRank": 22,
     "sourceWindow": "7D",
     "sourceName": "Vidirun Top 50 Short-Form Videos",
@@ -316346,7 +316471,7 @@
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "OmW7JLCFUtM",
@@ -317379,34 +317504,35 @@
     "region": "us",
     "regionLabel": "미국",
     "title": "USA Viral Dance Trend 2026 🇺🇸🔥#Astronomia #CoffinDance #DanceShorts#FYP #Viral #BeatDrop#TrendingNow",
-    "channel": "Aaru day Day",
+    "channel": "Viral Dancer 2.0as",
     "category": "YouTube Data API Shorts Search",
     "shortsUrl": "https://www.youtube.com/shorts/ZmnEoE0Tf6w",
     "thumbnail": "https://i.ytimg.com/vi/ZmnEoE0Tf6w/hqdefault.jpg",
     "viewsGained": 4866042,
-    "likeCount": 5880,
-    "sourceRank": 19,
+    "likeCount": 284,
+    "sourceRank": 12,
     "sourceWindow": "api-viewCount",
-    "sourceName": "YouTube Data API - 미국",
-    "sourceUrl": "https://www.youtube.com/results?search_query=US+trending+shorts+dance+music",
+    "sourceName": "YouTube Data API - 독일",
+    "sourceUrl": "https://www.youtube.com/results?search_query=%23shorts+tanz+musik+trend+deutschland",
     "collectedAt": "2026-05-25T06:03:12+09:00",
-    "publishedAt": "2026-12-15",
+    "publishedAt": "2026-12-07",
     "matchNotes": [
       "source: YouTube Data API v3",
-      "api query: US trending shorts dance music",
+      "api query: #shorts tanz musik trend deutschland",
       "official search and video metadata",
       "api short-duration shorts candidate",
       "core keyword: dance",
       "music/trend signal: trend",
       "shorts text signal",
-      "manual visual/audio check recommended"
+      "manual visual/audio check recommended",
+      "metadata: YouTube Data API video details"
     ],
     "duration": 22,
     "width": 1080,
     "height": 1920,
     "aspectRatio": 0.5625,
     "isShort9x16": true,
-    "lastSeenAt": "2026-12-24T09:04:59+09:00"
+    "lastSeenAt": "2026-12-24T10:44:24+09:00"
   },
   {
     "id": "vWd2Bbd54_k",
