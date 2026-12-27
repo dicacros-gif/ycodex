@@ -1,5 +1,272 @@
 [
   {
+    "dateKey": "2026-12-28",
+    "updatedAt": "2026-12-28T08:37:07+09:00",
+    "updatedLabel": "12/28 08:37",
+    "global": {
+      "title": "트렌드 분석",
+      "metrics": [
+        {
+          "label": "전체 표시",
+          "value": "10803개"
+        },
+        {
+          "label": "오늘 감지",
+          "value": "162개"
+        },
+        {
+          "label": "신규 편입",
+          "value": "17개"
+        },
+        {
+          "label": "분석 표본",
+          "value": "162개"
+        },
+        {
+          "label": "기준",
+          "value": "50,000뷰 이상"
+        }
+      ],
+      "badges": [
+        "댄스·음악 챌린지 132개",
+        "편집·슬로우드 사운드 22개",
+        "상황형 코미디·짧은 사건 21개",
+        "K-pop·아이돌 파생 8개"
+      ],
+      "cards": [
+        {
+          "title": "핵심 영상",
+          "videos": [
+            {
+              "id": "CqJ3ne3FxaI",
+              "rank": "#1",
+              "title": "POKE the Balloon… It WON’T Pop?! 🎈😱 Science Trick #kidsle...",
+              "thumbnail": "https://i.ytimg.com/vi/CqJ3ne3FxaI/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/CqJ3ne3FxaI",
+              "views": "521,696,607",
+              "likes": "2,610,851",
+              "duration": "0:18",
+              "cluster": "제목·조회수 기반 급상승"
+            },
+            {
+              "id": "anaZZ8MJ3k8",
+              "rank": "#2",
+              "title": "Aaj Mangalwar Hai 🩺 | डॉक्टर ने मम्मी का किया इलाज! ❤️ #s...",
+              "thumbnail": "https://i.ytimg.com/vi/anaZZ8MJ3k8/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/anaZZ8MJ3k8",
+              "views": "270,116,780",
+              "likes": "1,938,505",
+              "duration": "0:38",
+              "cluster": "제목·조회수 기반 급상승"
+            },
+            {
+              "id": "8nBt2YVMRr0",
+              "rank": "#3",
+              "title": "ShahRukh Khan Cool Trending Dance performance | Daddy Coo...",
+              "thumbnail": "https://i.ytimg.com/vi/8nBt2YVMRr0/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/8nBt2YVMRr0",
+              "views": "261,505,302",
+              "likes": "1,743,589",
+              "duration": "0:16",
+              "cluster": "댄스·음악 챌린지"
+            }
+          ],
+          "items": [
+            {
+              "label": "#1",
+              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Scien… · 조회 521,696,607 · 좋아요 2,610,851 · 18초 · 제목·조회수 기반 급상승"
+            },
+            {
+              "label": "#2",
+              "text": "Aaj Mangalwar Hai 🩺 | डॉक्टर ने मम्मी का… · 조회 270,116,780 · 좋아요 1,938,505 · 38초 · 제목·조회수 기반 급상승"
+            },
+            {
+              "label": "#3",
+              "text": "ShahRukh Khan Cool Trending Dance perform… · 조회 261,505,302 · 좋아요 1,743,589 · 16초 · 댄스·음악 챌린지"
+            }
+          ]
+        },
+        {
+          "title": "오늘 신호",
+          "items": [
+            {
+              "label": "강한 포맷",
+              "text": "댄스·음악 챌린지 132개 / 81%"
+            },
+            {
+              "label": "감지 기준",
+              "text": "12/28 랭킹·API 재감지 162개 / 신규 편입 17개 / 기존 재확인 145개"
+            },
+            {
+              "label": "반응 밀도",
+              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Scien… · 좋아요 2,610,851 · 조회 대비 0.5%"
+            }
+          ]
+        },
+        {
+          "title": "제작 액션",
+          "items": [
+            {
+              "label": "우선 적용",
+              "text": "음악 훅과 따라 하기 쉬운 동작을 초반에 배치하고, 루프가 자연스럽게 이어지게 만듦"
+            },
+            {
+              "label": "참고 영상",
+              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Science T… · 조회 521,696,607 · 좋아요 2,610,851"
+            },
+            {
+              "label": "길이",
+              "text": "40초 미만 162개 / 제한 근접 8개 / 평균 19초"
+            },
+            {
+              "label": "변화",
+              "text": "댄스·음악 챌린지 비중 +56%p / 오늘 랭킹에서 가장 빠르게 확대"
+            },
+            {
+              "label": "검토 포인트",
+              "text": "첫 프레임에서 결과 질문을 만들고 마지막 컷에서 보상 회수"
+            }
+          ]
+        }
+      ],
+      "sources": [],
+      "creatorCards": []
+    },
+    "api": {
+      "title": "YouTube API 인사이트",
+      "metrics": [
+        {
+          "label": "전체 표시",
+          "value": "2248개"
+        },
+        {
+          "label": "오늘 감지",
+          "value": "128개"
+        },
+        {
+          "label": "신규 편입",
+          "value": "14개"
+        },
+        {
+          "label": "분석 표본",
+          "value": "128개"
+        },
+        {
+          "label": "기준",
+          "value": "50,000뷰 이상"
+        }
+      ],
+      "badges": [
+        "댄스·음악 챌린지 128개",
+        "편집·슬로우드 사운드 22개",
+        "상황형 코미디·짧은 사건 11개",
+        "K-pop·아이돌 파생 8개"
+      ],
+      "cards": [
+        {
+          "title": "핵심 영상",
+          "videos": [
+            {
+              "id": "Os-GOa9KWPA",
+              "rank": "#1",
+              "title": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #challenge #da...",
+              "thumbnail": "https://i.ytimg.com/vi/Os-GOa9KWPA/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/Os-GOa9KWPA",
+              "views": "31,464,184",
+              "likes": "124,181",
+              "duration": "0:14",
+              "cluster": "댄스·음악 챌린지"
+            },
+            {
+              "id": "k4zrIMtpO2A",
+              "rank": "#2",
+              "title": "🌸🩷 #trending #dance #youtubeshorts #shorts #viral #shortv...",
+              "thumbnail": "https://i.ytimg.com/vi/k4zrIMtpO2A/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/k4zrIMtpO2A",
+              "views": "20,727,776",
+              "likes": "123,059",
+              "duration": "0:14",
+              "cluster": "댄스·음악 챌린지"
+            },
+            {
+              "id": "Dx2Xm9pz-oY",
+              "rank": "#3",
+              "title": "JASMIN AND JAMES VIRAL TIKTOK DANCE TREND - #dance #trend...",
+              "thumbnail": "https://i.ytimg.com/vi/Dx2Xm9pz-oY/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/Dx2Xm9pz-oY",
+              "views": "28,861,133",
+              "likes": "2,267",
+              "duration": "0:13",
+              "cluster": "댄스·음악 챌린지"
+            }
+          ],
+          "items": [
+            {
+              "label": "#1",
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,464,184 · 좋아요 124,181 · 14초 · 댄스·음악 챌린지"
+            },
+            {
+              "label": "#2",
+              "text": "🌸🩷 #trending #dance #youtubeshorts #short… · 조회 20,727,776 · 좋아요 123,059 · 14초 · 댄스·음악 챌린지"
+            },
+            {
+              "label": "#3",
+              "text": "JASMIN AND JAMES VIRAL TIKTOK DANCE TREND… · 조회 28,861,133 · 좋아요 2,267 · 13초 · 댄스·음악 챌린지"
+            }
+          ]
+        },
+        {
+          "title": "오늘 신호",
+          "items": [
+            {
+              "label": "강한 포맷",
+              "text": "댄스·음악 챌린지 128개 / 100%"
+            },
+            {
+              "label": "감지 기준",
+              "text": "12/28 랭킹·API 재감지 128개 / 신규 편입 14개 / 기존 재확인 114개"
+            },
+            {
+              "label": "반응 밀도",
+              "text": "Jingle bell Brazilian dance trend #trend… · 좋아요 151,525 · 조회 대비 1.5%"
+            },
+            {
+              "label": "API 조건",
+              "text": "search / videos / 50,000뷰 이상 / 40초 미만"
+            }
+          ]
+        },
+        {
+          "title": "제작 액션",
+          "items": [
+            {
+              "label": "우선 적용",
+              "text": "음악 훅과 따라 하기 쉬운 동작을 초반에 배치하고, 루프가 자연스럽게 이어지게 만듦"
+            },
+            {
+              "label": "참고 영상",
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #c… · 조회 31,464,184 · 좋아요 124,181"
+            },
+            {
+              "label": "길이",
+              "text": "40초 미만 128개 / 제한 근접 5개 / 평균 18초"
+            },
+            {
+              "label": "변화",
+              "text": "댄스·음악 챌린지 강세 유지 / 12/28 재감지 표본 기준"
+            },
+            {
+              "label": "검토 포인트",
+              "text": "첫 프레임에서 결과 질문을 만들고 마지막 컷에서 보상 회수"
+            }
+          ]
+        }
+      ],
+      "sources": [],
+      "creatorCards": []
+    }
+  },
+  {
     "dateKey": "2026-12-27",
     "updatedAt": "2026-12-27T09:59:17+09:00",
     "updatedLabel": "12/27 09:59",
@@ -8,11 +275,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
-          "value": "492개"
+          "value": "366개"
         },
         {
           "label": "신규 편입",
@@ -20,7 +287,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "492개"
+          "value": "366개"
         },
         {
           "label": "기준",
@@ -28,10 +295,10 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 161개",
-        "상황형 코미디·짧은 사건 52개",
-        "편집·슬로우드 사운드 23개",
-        "K-pop·아이돌 파생 10개"
+        "댄스·음악 챌린지 58개",
+        "상황형 코미디·짧은 사건 34개",
+        "편집·슬로우드 사운드 6개",
+        "스포츠·퍼포먼스 순간 3개"
       ],
       "cards": [
         {
@@ -91,11 +358,11 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 161개 / 33%"
+              "text": "댄스·음악 챌린지 58개 / 16%"
             },
             {
               "label": "감지 기준",
-              "text": "12/27 랭킹·API 재감지 492개 / 신규 편입 71개 / 기존 재확인 421개"
+              "text": "12/27 랭킹·API 재감지 366개 / 신규 편입 71개 / 기존 재확인 295개"
             },
             {
               "label": "반응 밀도",
@@ -116,7 +383,7 @@
             },
             {
               "label": "길이",
-              "text": "40초 미만 492개 / 제한 근접 31개 / 평균 20초"
+              "text": "40초 미만 366개 / 제한 근접 24개 / 평균 21초"
             },
             {
               "label": "변화",
@@ -137,11 +404,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
-          "value": "131개"
+          "value": "30개"
         },
         {
           "label": "신규 편입",
@@ -149,7 +416,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "131개"
+          "value": "30개"
         },
         {
           "label": "기준",
@@ -157,10 +424,10 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 131개",
-        "편집·슬로우드 사운드 21개",
-        "상황형 코미디·짧은 사건 13개",
-        "K-pop·아이돌 파생 10개"
+        "댄스·음악 챌린지 30개",
+        "편집·슬로우드 사운드 4개",
+        "상황형 코미디·짧은 사건 4개",
+        "K-pop·아이돌 파생 3개"
       ],
       "cards": [
         {
@@ -178,24 +445,24 @@
               "cluster": "댄스·음악 챌린지"
             },
             {
-              "id": "Os-GOa9KWPA",
+              "id": "1BprEJAeLB0",
               "rank": "#2",
-              "title": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #challenge #da...",
-              "thumbnail": "https://i.ytimg.com/vi/Os-GOa9KWPA/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/Os-GOa9KWPA",
-              "views": "31,302,253",
-              "likes": "123,622",
-              "duration": "0:14",
+              "title": "plucky Plucky Trend | Group Dance | Wait For End #shorts...",
+              "thumbnail": "https://i.ytimg.com/vi/1BprEJAeLB0/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/1BprEJAeLB0",
+              "views": "16,948,081",
+              "likes": "60,442",
+              "duration": "0:15",
               "cluster": "댄스·음악 챌린지"
             },
             {
-              "id": "k4zrIMtpO2A",
+              "id": "SiHrA4XpKdI",
               "rank": "#3",
-              "title": "🌸🩷 #trending #dance #youtubeshorts #shorts #viral #shortv...",
-              "thumbnail": "https://i.ytimg.com/vi/k4zrIMtpO2A/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/k4zrIMtpO2A",
-              "views": "19,987,373",
-              "likes": "119,404",
+              "title": "Taki Taki Trend ❌ Fighting 😂😂 fun by Rising Stars #youtub...",
+              "thumbnail": "https://i.ytimg.com/vi/SiHrA4XpKdI/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/SiHrA4XpKdI",
+              "views": "15,014,381",
+              "likes": "56,880",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             }
@@ -207,11 +474,11 @@
             },
             {
               "label": "#2",
-              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,302,253 · 좋아요 123,622 · 14초 · 댄스·음악 챌린지"
+              "text": "plucky Plucky Trend | Group Dance | Wait… · 조회 16,948,081 · 좋아요 60,442 · 15초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "🌸🩷 #trending #dance #youtubeshorts #short… · 조회 19,987,373 · 좋아요 119,404 · 14초 · 댄스·음악 챌린지"
+              "text": "Taki Taki Trend ❌ Fighting 😂😂 fun by Risi… · 조회 15,014,381 · 좋아요 56,880 · 14초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -220,11 +487,11 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 131개 / 100%"
+              "text": "댄스·음악 챌린지 30개 / 100%"
             },
             {
               "label": "감지 기준",
-              "text": "12/27 랭킹·API 재감지 131개 / 신규 편입 8개 / 기존 재확인 123개"
+              "text": "12/27 랭킹·API 재감지 30개 / 신규 편입 8개 / 기존 재확인 22개"
             },
             {
               "label": "반응 밀도",
@@ -249,11 +516,11 @@
             },
             {
               "label": "길이",
-              "text": "40초 미만 131개 / 제한 근접 5개 / 평균 18초"
+              "text": "40초 미만 30개 / 제한 근접 0개 / 평균 16초"
             },
             {
               "label": "변화",
-              "text": "댄스·음악 챌린지 강세 유지 / 12/27 재감지 표본 기준"
+              "text": "상황형 코미디·짧은 사건 비중 +9%p / 오늘 랭킹에서 가장 빠르게 확대"
             },
             {
               "label": "검토 포인트",
@@ -275,11 +542,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
-          "value": "53개"
+          "value": "50개"
         },
         {
           "label": "신규 편입",
@@ -287,7 +554,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "53개"
+          "value": "50개"
         },
         {
           "label": "기준",
@@ -295,9 +562,9 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 22개",
+        "댄스·음악 챌린지 19개",
         "상황형 코미디·짧은 사건 6개",
-        "편집·슬로우드 사운드 3개"
+        "편집·슬로우드 사운드 2개"
       ],
       "cards": [
         {
@@ -357,11 +624,11 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 22개 / 42%"
+              "text": "댄스·음악 챌린지 19개 / 38%"
             },
             {
               "label": "감지 기준",
-              "text": "12/26 랭킹·API 재감지 53개 / 신규 편입 19개 / 기존 재확인 34개"
+              "text": "12/26 랭킹·API 재감지 50개 / 신규 편입 19개 / 기존 재확인 31개"
             },
             {
               "label": "반응 밀도",
@@ -382,11 +649,11 @@
             },
             {
               "label": "길이",
-              "text": "40초 미만 53개 / 제한 근접 1개 / 평균 20초"
+              "text": "40초 미만 50개 / 제한 근접 1개 / 평균 20초"
             },
             {
               "label": "변화",
-              "text": "댄스·음악 챌린지 비중 +16%p / 오늘 랭킹에서 가장 빠르게 확대"
+              "text": "댄스·음악 챌린지 비중 +12%p / 오늘 랭킹에서 가장 빠르게 확대"
             },
             {
               "label": "검토 포인트",
@@ -403,11 +670,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
-          "value": "19개"
+          "value": "16개"
         },
         {
           "label": "신규 편입",
@@ -415,7 +682,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "19개"
+          "value": "16개"
         },
         {
           "label": "기준",
@@ -423,8 +690,8 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 19개",
-        "편집·슬로우드 사운드 3개"
+        "댄스·음악 챌린지 16개",
+        "편집·슬로우드 사운드 2개"
       ],
       "cards": [
         {
@@ -458,8 +725,8 @@
               "title": "\"Doom Is Cooked?\" - Avengers Doomsday Edit | IMITADORA FU...",
               "thumbnail": "https://i.ytimg.com/vi/Qv2xDCdVD18/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Qv2xDCdVD18",
-              "views": "2,466,012",
-              "likes": "69,828",
+              "views": "2,589,774",
+              "likes": "72,569",
               "duration": "0:27",
               "cluster": "댄스·음악 챌린지"
             }
@@ -475,7 +742,7 @@
             },
             {
               "label": "#3",
-              "text": "\"Doom Is Cooked?\" - Avengers Doomsday Edi… · 조회 2,466,012 · 좋아요 69,828 · 27초 · 댄스·음악 챌린지"
+              "text": "\"Doom Is Cooked?\" - Avengers Doomsday Edi… · 조회 2,589,774 · 좋아요 72,569 · 27초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -484,11 +751,11 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 19개 / 100%"
+              "text": "댄스·음악 챌린지 16개 / 100%"
             },
             {
               "label": "감지 기준",
-              "text": "12/26 랭킹·API 재감지 19개 / 신규 편입 10개 / 기존 재확인 9개"
+              "text": "12/26 랭킹·API 재감지 16개 / 신규 편입 10개 / 기존 재확인 6개"
             },
             {
               "label": "반응 밀도",
@@ -513,7 +780,7 @@
             },
             {
               "label": "길이",
-              "text": "40초 미만 19개 / 제한 근접 0개 / 평균 19초"
+              "text": "40초 미만 16개 / 제한 근접 0개 / 평균 18초"
             },
             {
               "label": "변화",
@@ -539,7 +806,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -668,7 +935,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -709,25 +976,25 @@
               "cluster": "댄스·음악 챌린지"
             },
             {
-              "id": "whCgVFEYqF0",
+              "id": "9bICTXfgR3c",
               "rank": "#2",
+              "title": "Tu Mil Jaaye extended dance 💃King | Rate us 1–10 #shorts...",
+              "thumbnail": "https://i.ytimg.com/vi/9bICTXfgR3c/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/9bICTXfgR3c",
+              "views": "3,675,975",
+              "likes": "19,898",
+              "duration": "0:37",
+              "cluster": "댄스·음악 챌린지"
+            },
+            {
+              "id": "whCgVFEYqF0",
+              "rank": "#3",
               "title": "dilruba dilnasheen - new viral dance video | new song #vi...",
               "thumbnail": "https://i.ytimg.com/vi/whCgVFEYqF0/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/whCgVFEYqF0",
               "views": "4,748,624",
               "likes": "786",
               "duration": "0:25",
-              "cluster": "댄스·음악 챌린지"
-            },
-            {
-              "id": "hhL0Ag7cx5c",
-              "rank": "#3",
-              "title": "Nona Kaka Sayang - Iki Dano | Dance Tiktok #shorts #fyp #...",
-              "thumbnail": "https://i.ytimg.com/vi/hhL0Ag7cx5c/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/hhL0Ag7cx5c",
-              "views": "2,745,430",
-              "likes": "16,992",
-              "duration": "0:26",
               "cluster": "댄스·음악 챌린지"
             }
           ],
@@ -738,11 +1005,11 @@
             },
             {
               "label": "#2",
-              "text": "dilruba dilnasheen - new viral dance vide… · 조회 4,748,624 · 좋아요 786 · 25초 · 댄스·음악 챌린지"
+              "text": "Tu Mil Jaaye extended dance 💃King | Rate… · 조회 3,675,975 · 좋아요 19,898 · 37초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "Nona Kaka Sayang - Iki Dano | Dance Tikto… · 조회 2,745,430 · 좋아요 16,992 · 26초 · 댄스·음악 챌린지"
+              "text": "dilruba dilnasheen - new viral dance vide… · 조회 4,748,624 · 좋아요 786 · 25초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -806,7 +1073,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -841,8 +1108,8 @@
               "title": "can't handle this baby elephant anymore! 😅🤣 #funny #shorts",
               "thumbnail": "https://i.ytimg.com/vi/vXz-y_hNZVM/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/vXz-y_hNZVM",
-              "views": "56,577,682",
-              "likes": "289,328",
+              "views": "62,140,977",
+              "likes": "318,939",
               "duration": "0:20",
               "cluster": "상황형 코미디·짧은 사건"
             },
@@ -852,8 +1119,8 @@
               "title": "Arhaan ne dikhaya Magic 🪄 #shorts #viralvideo #trendingsh...",
               "thumbnail": "https://i.ytimg.com/vi/gdmKvkz6eaY/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/gdmKvkz6eaY",
-              "views": "54,502,816",
-              "likes": "298,872",
+              "views": "59,675,241",
+              "likes": "325,979",
               "duration": "0:17",
               "cluster": "제목·조회수 기반 급상승"
             },
@@ -863,8 +1130,8 @@
               "title": "#komedi 😳👏",
               "thumbnail": "https://i.ytimg.com/vi/4AB2pXC199k/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/4AB2pXC199k",
-              "views": "49,868,554",
-              "likes": "326,444",
+              "views": "52,628,088",
+              "likes": "343,091",
               "duration": "0:16",
               "cluster": "제목·조회수 기반 급상승"
             }
@@ -872,15 +1139,15 @@
           "items": [
             {
               "label": "#1",
-              "text": "can't handle this baby elephant anymore!… · 조회 56,577,682 · 좋아요 289,328 · 20초 · 상황형 코미디·짧은 사건"
+              "text": "can't handle this baby elephant anymore!… · 조회 62,140,977 · 좋아요 318,939 · 20초 · 상황형 코미디·짧은 사건"
             },
             {
               "label": "#2",
-              "text": "Arhaan ne dikhaya Magic 🪄 #shorts #viralv… · 조회 54,502,816 · 좋아요 298,872 · 17초 · 제목·조회수 기반 급상승"
+              "text": "Arhaan ne dikhaya Magic 🪄 #shorts #viralv… · 조회 59,675,241 · 좋아요 325,979 · 17초 · 제목·조회수 기반 급상승"
             },
             {
               "label": "#3",
-              "text": "#komedi 😳👏 · 조회 49,868,554 · 좋아요 326,444 · 16초 · 제목·조회수 기반 급상승"
+              "text": "#komedi 😳👏 · 조회 52,628,088 · 좋아요 343,091 · 16초 · 제목·조회수 기반 급상승"
             }
           ]
         },
@@ -910,7 +1177,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "can't handle this baby elephant anymore! 😅🤣 #… · 조회 56,577,682 · 좋아요 289,328"
+              "text": "can't handle this baby elephant anymore! 😅🤣 #… · 조회 62,140,977 · 좋아요 318,939"
             },
             {
               "label": "길이",
@@ -935,7 +1202,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -981,8 +1248,8 @@
               "title": "TRUMPETS #trending #shorts #dance #couple #viral #fyp",
               "thumbnail": "https://i.ytimg.com/vi/HN_eQ9NsfJQ/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/HN_eQ9NsfJQ",
-              "views": "12,426,551",
-              "likes": "33,198",
+              "views": "13,379,601",
+              "likes": "36,098",
               "duration": "0:10",
               "cluster": "댄스·음악 챌린지"
             },
@@ -992,8 +1259,8 @@
               "title": "『SUIATSU』Dance challenge #Hyunjin w/ #NEXZ #SOGEON 🐾 @NEX...",
               "thumbnail": "https://i.ytimg.com/vi/a4t_7yq6svg/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/a4t_7yq6svg",
-              "views": "732,803",
-              "likes": "95,093",
+              "views": "739,330",
+              "likes": "95,673",
               "duration": "0:28",
               "cluster": "댄스·음악 챌린지"
             }
@@ -1005,11 +1272,11 @@
             },
             {
               "label": "#2",
-              "text": "TRUMPETS #trending #shorts #dance #couple… · 조회 12,426,551 · 좋아요 33,198 · 10초 · 댄스·음악 챌린지"
+              "text": "TRUMPETS #trending #shorts #dance #couple… · 조회 13,379,601 · 좋아요 36,098 · 10초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "『SUIATSU』Dance challenge #Hyunjin w / #NEX… · 조회 732,803 · 좋아요 95,093 · 28초 · 댄스·음악 챌린지"
+              "text": "『SUIATSU』Dance challenge #Hyunjin w / #NEX… · 조회 739,330 · 좋아요 95,673 · 28초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -1073,7 +1340,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -1108,8 +1375,8 @@
               "title": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال #funny...",
               "thumbnail": "https://i.ytimg.com/vi/a-IfQdLIESU/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/a-IfQdLIESU",
-              "views": "105,506,109",
-              "likes": "679,542",
+              "views": "111,477,870",
+              "likes": "716,701",
               "duration": "0:25",
               "cluster": "상황형 코미디·짧은 사건"
             },
@@ -1119,8 +1386,8 @@
               "title": "Merry Christmas 🎄🎅🏼 #funny #fyp #christmas",
               "thumbnail": "https://i.ytimg.com/vi/prQXYhw-SUE/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/prQXYhw-SUE",
-              "views": "52,380,740",
-              "likes": "722,763",
+              "views": "52,671,798",
+              "likes": "725,015",
               "duration": "0:29",
               "cluster": "상황형 코미디·짧은 사건"
             },
@@ -1130,8 +1397,8 @@
               "title": "Never Underestimate A Woman’s Memory 😂🧠",
               "thumbnail": "https://i.ytimg.com/vi/o92mFDCXWDY/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/o92mFDCXWDY",
-              "views": "37,295,845",
-              "likes": "560,038",
+              "views": "38,906,195",
+              "likes": "586,994",
               "duration": "0:19",
               "cluster": "제목·조회수 기반 급상승"
             }
@@ -1139,15 +1406,15 @@
           "items": [
             {
               "label": "#1",
-              "text": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتع… · 조회 105,506,109 · 좋아요 679,542 · 25초 · 상황형 코미디·짧은 사건"
+              "text": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتع… · 조회 111,477,870 · 좋아요 716,701 · 25초 · 상황형 코미디·짧은 사건"
             },
             {
               "label": "#2",
-              "text": "Merry Christmas 🎄🎅🏼 #funny #fyp #christmas · 조회 52,380,740 · 좋아요 722,763 · 29초 · 상황형 코미디·짧은 사건"
+              "text": "Merry Christmas 🎄🎅🏼 #funny #fyp #christmas · 조회 52,671,798 · 좋아요 725,015 · 29초 · 상황형 코미디·짧은 사건"
             },
             {
               "label": "#3",
-              "text": "Never Underestimate A Woman’s Memory 😂🧠 · 조회 37,295,845 · 좋아요 560,038 · 19초 · 제목·조회수 기반 급상승"
+              "text": "Never Underestimate A Woman’s Memory 😂🧠 · 조회 38,906,195 · 좋아요 586,994 · 19초 · 제목·조회수 기반 급상승"
             }
           ]
         },
@@ -1164,7 +1431,7 @@
             },
             {
               "label": "반응 밀도",
-              "text": "Merry Christmas 🎄🎅🏼 #funny #fyp #christmas · 좋아요 722,763 · 조회 대비 1.4%"
+              "text": "Merry Christmas 🎄🎅🏼 #funny #fyp #christmas · 좋아요 725,015 · 조회 대비 1.4%"
             }
           ]
         },
@@ -1177,7 +1444,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة لل… · 조회 105,506,109 · 좋아요 679,542"
+              "text": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة لل… · 조회 111,477,870 · 좋아요 716,701"
             },
             {
               "label": "길이",
@@ -1202,7 +1469,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -1340,7 +1607,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -1386,8 +1653,8 @@
               "title": "Don't Be Afraid, I'll Save the Kitten 😭💔",
               "thumbnail": "https://i.ytimg.com/vi/wWiybw8l2pc/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/wWiybw8l2pc",
-              "views": "137,829,908",
-              "likes": "534,509",
+              "views": "140,897,589",
+              "likes": "546,430",
               "duration": "0:19",
               "cluster": "제목·조회수 기반 급상승"
             },
@@ -1397,8 +1664,8 @@
               "title": "This mama elephant and her baby are so smart! 🤭🤣 #funny #...",
               "thumbnail": "https://i.ytimg.com/vi/xdhInOriq3U/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/xdhInOriq3U",
-              "views": "106,787,395",
-              "likes": "773,965",
+              "views": "110,787,756",
+              "likes": "799,216",
               "duration": "0:17",
               "cluster": "상황형 코미디·짧은 사건"
             }
@@ -1410,11 +1677,11 @@
             },
             {
               "label": "#2",
-              "text": "Don't Be Afraid, I'll Save the Kitten 😭💔 · 조회 137,829,908 · 좋아요 534,509 · 19초 · 제목·조회수 기반 급상승"
+              "text": "Don't Be Afraid, I'll Save the Kitten 😭💔 · 조회 140,897,589 · 좋아요 546,430 · 19초 · 제목·조회수 기반 급상승"
             },
             {
               "label": "#3",
-              "text": "This mama elephant and her baby are so sm… · 조회 106,787,395 · 좋아요 773,965 · 17초 · 상황형 코미디·짧은 사건"
+              "text": "This mama elephant and her baby are so sm… · 조회 110,787,756 · 좋아요 799,216 · 17초 · 상황형 코미디·짧은 사건"
             }
           ]
         },
@@ -1469,7 +1736,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -1509,24 +1776,24 @@
               "cluster": "댄스·음악 챌린지"
             },
             {
-              "id": "BL_RPxxUC7A",
+              "id": "kgN7wZXJjKU",
               "rank": "#2",
+              "title": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ",
+              "thumbnail": "https://i.ytimg.com/vi/kgN7wZXJjKU/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/kgN7wZXJjKU",
+              "views": "2,971,457",
+              "likes": "22,308",
+              "duration": "0:14",
+              "cluster": "댄스·음악 챌린지"
+            },
+            {
+              "id": "BL_RPxxUC7A",
+              "rank": "#3",
               "title": "레전드 케이팝 아이돌과 'NEON' 한 글자 챌린지 도전?! 뭔데ㅋㅋ",
               "thumbnail": "https://i.ytimg.com/vi/BL_RPxxUC7A/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/BL_RPxxUC7A",
               "views": "3,166,324",
               "likes": "19,447",
-              "duration": "0:14",
-              "cluster": "댄스·음악 챌린지"
-            },
-            {
-              "id": "kgN7wZXJjKU",
-              "rank": "#3",
-              "title": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ",
-              "thumbnail": "https://i.ytimg.com/vi/kgN7wZXJjKU/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/kgN7wZXJjKU",
-              "views": "2,799,139",
-              "likes": "20,786",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             }
@@ -1538,11 +1805,11 @@
             },
             {
               "label": "#2",
-              "text": "레전드 케이팝 아이돌과 'NEON' 한 글자 챌린지 도전?! 뭔데ㅋㅋ · 조회 3,166,324 · 좋아요 19,447 · 14초 · 댄스·음악 챌린지"
+              "text": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ · 조회 2,971,457 · 좋아요 22,308 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ · 조회 2,799,139 · 좋아요 20,786 · 14초 · 댄스·음악 챌린지"
+              "text": "레전드 케이팝 아이돌과 'NEON' 한 글자 챌린지 도전?! 뭔데ㅋㅋ · 조회 3,166,324 · 좋아요 19,447 · 14초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -1606,11 +1873,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
-          "value": "54개"
+          "value": "53개"
         },
         {
           "label": "신규 편입",
@@ -1618,7 +1885,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "54개"
+          "value": "53개"
         },
         {
           "label": "기준",
@@ -1626,7 +1893,7 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 28개",
+        "댄스·음악 챌린지 27개",
         "상황형 코미디·짧은 사건 8개",
         "편집·슬로우드 사운드 6개",
         "스포츠·퍼포먼스 순간 1개"
@@ -1641,8 +1908,8 @@
               "title": "Daddy Cool - King Version | Shahrukh Khan | Braham Dev Ra...",
               "thumbnail": "https://i.ytimg.com/vi/RHeR8rKc4bU/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/RHeR8rKc4bU",
-              "views": "123,874,927",
-              "likes": "664,300",
+              "views": "123,891,452",
+              "likes": "664,262",
               "duration": "0:16",
               "cluster": "댄스·음악 챌린지"
             },
@@ -1652,8 +1919,8 @@
               "title": "طريقة ممتعة للأطفال لمعرف تميز ألون الصحيح سبونج بوب ممتع...",
               "thumbnail": "https://i.ytimg.com/vi/bmQy89GumsM/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/bmQy89GumsM",
-              "views": "114,541,983",
-              "likes": "616,200",
+              "views": "114,554,721",
+              "likes": "616,071",
               "duration": "0:17",
               "cluster": "상황형 코미디·짧은 사건"
             },
@@ -1672,11 +1939,11 @@
           "items": [
             {
               "label": "#1",
-              "text": "Daddy Cool - King Version | Shahrukh Khan… · 조회 123,874,927 · 좋아요 664,300 · 16초 · 댄스·음악 챌린지"
+              "text": "Daddy Cool - King Version | Shahrukh Khan… · 조회 123,891,452 · 좋아요 664,262 · 16초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
-              "text": "طريقة ممتعة للأطفال لمعرف تميز ألون الصحي… · 조회 114,541,983 · 좋아요 616,200 · 17초 · 상황형 코미디·짧은 사건"
+              "text": "طريقة ممتعة للأطفال لمعرف تميز ألون الصحي… · 조회 114,554,721 · 좋아요 616,071 · 17초 · 상황형 코미디·짧은 사건"
             },
             {
               "label": "#3",
@@ -1689,15 +1956,15 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 28개 / 52%"
+              "text": "댄스·음악 챌린지 27개 / 51%"
             },
             {
               "label": "감지 기준",
-              "text": "12/21 랭킹·API 재감지 54개 / 신규 편입 32개 / 기존 재확인 22개"
+              "text": "12/21 랭킹·API 재감지 53개 / 신규 편입 32개 / 기존 재확인 21개"
             },
             {
               "label": "반응 밀도",
-              "text": "Daddy Cool - King Version | Shahrukh Khan… · 좋아요 664,300 · 조회 대비 0.5%"
+              "text": "Daddy Cool - King Version | Shahrukh Khan… · 좋아요 664,262 · 조회 대비 0.5%"
             }
           ]
         },
@@ -1710,15 +1977,15 @@
             },
             {
               "label": "참고 영상",
-              "text": "Daddy Cool - King Version | Shahrukh Khan | B… · 조회 123,874,927 · 좋아요 664,300"
+              "text": "Daddy Cool - King Version | Shahrukh Khan | B… · 조회 123,891,452 · 좋아요 664,262"
             },
             {
               "label": "길이",
-              "text": "40초 미만 54개 / 제한 근접 3개 / 평균 20초"
+              "text": "40초 미만 53개 / 제한 근접 3개 / 평균 20초"
             },
             {
               "label": "변화",
-              "text": "댄스·음악 챌린지 비중 +26%p / 오늘 랭킹에서 가장 빠르게 확대"
+              "text": "댄스·음악 챌린지 비중 +25%p / 오늘 랭킹에서 가장 빠르게 확대"
             },
             {
               "label": "검토 포인트",
@@ -1735,11 +2002,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
-          "value": "25개"
+          "value": "24개"
         },
         {
           "label": "신규 편입",
@@ -1747,7 +2014,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "25개"
+          "value": "24개"
         },
         {
           "label": "기준",
@@ -1755,7 +2022,7 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 25개",
+        "댄스·음악 챌린지 24개",
         "편집·슬로우드 사운드 6개",
         "스포츠·퍼포먼스 순간 1개"
       ],
@@ -1780,8 +2047,8 @@
               "title": "KATSEYE Speed-Up Dance Battle — Who Survived MAX Speed? ⚡...",
               "thumbnail": "https://i.ytimg.com/vi/xfaqtGEH7M4/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/xfaqtGEH7M4",
-              "views": "6,389,765",
-              "likes": "44,522",
+              "views": "6,459,507",
+              "likes": "44,807",
               "duration": "0:20",
               "cluster": "댄스·음악 챌린지"
             },
@@ -1804,7 +2071,7 @@
             },
             {
               "label": "#2",
-              "text": "KATSEYE Speed-Up Dance Battle — Who Survi… · 조회 6,389,765 · 좋아요 44,522 · 20초 · 댄스·음악 챌린지"
+              "text": "KATSEYE Speed-Up Dance Battle — Who Survi… · 조회 6,459,507 · 좋아요 44,807 · 20초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
@@ -1817,11 +2084,11 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 25개 / 100%"
+              "text": "댄스·음악 챌린지 24개 / 100%"
             },
             {
               "label": "감지 기준",
-              "text": "12/21 랭킹·API 재감지 25개 / 신규 편입 10개 / 기존 재확인 15개"
+              "text": "12/21 랭킹·API 재감지 24개 / 신규 편입 10개 / 기존 재확인 14개"
             },
             {
               "label": "반응 밀도",
@@ -1846,7 +2113,7 @@
             },
             {
               "label": "길이",
-              "text": "40초 미만 25개 / 제한 근접 1개 / 평균 18초"
+              "text": "40초 미만 24개 / 제한 근접 1개 / 평균 18초"
             },
             {
               "label": "변화",
@@ -1872,7 +2139,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -1918,8 +2185,8 @@
               "title": "#Excavator #Tractor #ConstructionVehicles #KidsCartoon #S...",
               "thumbnail": "https://i.ytimg.com/vi/tYyOH-PaYJs/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/tYyOH-PaYJs",
-              "views": "122,998,905",
-              "likes": "868,593",
+              "views": "123,019,894",
+              "likes": "868,539",
               "duration": "0:35",
               "cluster": "제목·조회수 기반 급상승"
             },
@@ -1942,7 +2209,7 @@
             },
             {
               "label": "#2",
-              "text": "#Excavator #Tractor #ConstructionVehicles… · 조회 122,998,905 · 좋아요 868,593 · 35초 · 제목·조회수 기반 급상승"
+              "text": "#Excavator #Tractor #ConstructionVehicles… · 조회 123,019,894 · 좋아요 868,539 · 35초 · 제목·조회수 기반 급상승"
             },
             {
               "label": "#3",
@@ -2001,7 +2268,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -2058,8 +2325,8 @@
               "title": "할리퀸들이 표정댄스를?! #춤추는채린 #할리퀸 #댄스 #음악 #챌린지 #춤추는곰돌 #춤추는곰돌의랜덤댄스...",
               "thumbnail": "https://i.ytimg.com/vi/Ee2Cl72CtiI/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Ee2Cl72CtiI",
-              "views": "10,998,895",
-              "likes": "28,372",
+              "views": "11,094,970",
+              "likes": "28,562",
               "duration": "0:13",
               "cluster": "댄스·음악 챌린지"
             }
@@ -2075,7 +2342,7 @@
             },
             {
               "label": "#3",
-              "text": "할리퀸들이 표정댄스를?! #춤추는채린 #할리퀸 #댄스 #음악 #챌린지 #춤… · 조회 10,998,895 · 좋아요 28,372 · 13초 · 댄스·음악 챌린지"
+              "text": "할리퀸들이 표정댄스를?! #춤추는채린 #할리퀸 #댄스 #음악 #챌린지 #춤… · 조회 11,094,970 · 좋아요 28,562 · 13초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -2139,11 +2406,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
-          "value": "55개"
+          "value": "54개"
         },
         {
           "label": "신규 편입",
@@ -2151,7 +2418,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "55개"
+          "value": "54개"
         },
         {
           "label": "기준",
@@ -2180,25 +2447,25 @@
               "cluster": "댄스·음악 챌린지"
             },
             {
-              "id": "IiblxSYNu6k",
-              "rank": "#2",
-              "title": "Сочиняем песню с помощью эмодзи! 🎶🤖 #смешно от Little Can...",
-              "thumbnail": "https://i.ytimg.com/vi/IiblxSYNu6k/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/IiblxSYNu6k",
-              "views": "197,459,797",
-              "likes": "1,333,091",
-              "duration": "0:30",
-              "cluster": "제목·조회수 기반 급상승"
-            },
-            {
               "id": "zxdVtUK__Qc",
-              "rank": "#3",
+              "rank": "#2",
               "title": "قربنا نوصل . . 😍❤️",
               "thumbnail": "https://i.ytimg.com/vi/zxdVtUK__Qc/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/zxdVtUK__Qc",
               "views": "60,875,509",
               "likes": "1,309,657",
               "duration": "0:16",
+              "cluster": "제목·조회수 기반 급상승"
+            },
+            {
+              "id": "l0conXCyog0",
+              "rank": "#3",
+              "title": "Even dictators have hobbies 💀 #figureskating #shorts #spo...",
+              "thumbnail": "https://i.ytimg.com/vi/l0conXCyog0/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/l0conXCyog0",
+              "views": "63,462,503",
+              "likes": "642,745",
+              "duration": "0:14",
               "cluster": "제목·조회수 기반 급상승"
             }
           ],
@@ -2209,11 +2476,11 @@
             },
             {
               "label": "#2",
-              "text": "Сочиняем песню с помощью эмодзи! 🎶🤖 #смеш… · 조회 197,459,797 · 좋아요 1,333,091 · 30초 · 제목·조회수 기반 급상승"
+              "text": "قربنا نوصل / 😍❤️ · 조회 60,875,509 · 좋아요 1,309,657 · 16초 · 제목·조회수 기반 급상승"
             },
             {
               "label": "#3",
-              "text": "قربنا نوصل / 😍❤️ · 조회 60,875,509 · 좋아요 1,309,657 · 16초 · 제목·조회수 기반 급상승"
+              "text": "Even dictators have hobbies 💀 #figureskat… · 조회 63,462,503 · 좋아요 642,745 · 14초 · 제목·조회수 기반 급상승"
             }
           ]
         },
@@ -2222,15 +2489,15 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 27개 / 49%"
+              "text": "댄스·음악 챌린지 27개 / 50%"
             },
             {
               "label": "감지 기준",
-              "text": "12/19 랭킹·API 재감지 55개 / 신규 편입 37개 / 기존 재확인 18개"
+              "text": "12/19 랭킹·API 재감지 54개 / 신규 편입 37개 / 기존 재확인 17개"
             },
             {
               "label": "반응 밀도",
-              "text": "Сочиняем песню с помощью эмодзи! 🎶🤖 #смеш… · 좋아요 1,333,091 · 조회 대비 0.7%"
+              "text": "قربنا نوصل / 😍❤️ · 좋아요 1,309,657 · 조회 대비 2.2%"
             }
           ]
         },
@@ -2247,11 +2514,11 @@
             },
             {
               "label": "길이",
-              "text": "40초 미만 55개 / 제한 근접 7개 / 평균 21초"
+              "text": "40초 미만 54개 / 제한 근접 7개 / 평균 21초"
             },
             {
               "label": "변화",
-              "text": "댄스·음악 챌린지 비중 +23%p / 오늘 랭킹에서 가장 빠르게 확대"
+              "text": "댄스·음악 챌린지 비중 +24%p / 오늘 랭킹에서 가장 빠르게 확대"
             },
             {
               "label": "검토 포인트",
@@ -2268,7 +2535,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -2302,8 +2569,8 @@
               "title": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #challenge #da...",
               "thumbnail": "https://i.ytimg.com/vi/Os-GOa9KWPA/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Os-GOa9KWPA",
-              "views": "31,302,253",
-              "likes": "123,622",
+              "views": "31,464,184",
+              "likes": "124,181",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             },
@@ -2333,7 +2600,7 @@
           "items": [
             {
               "label": "#1",
-              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,302,253 · 좋아요 123,622 · 14초 · 댄스·음악 챌린지"
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,464,184 · 좋아요 124,181 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
@@ -2375,7 +2642,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #c… · 조회 31,302,253 · 좋아요 123,622"
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #c… · 조회 31,464,184 · 좋아요 124,181"
             },
             {
               "label": "길이",
@@ -2405,11 +2672,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
-          "value": "60개"
+          "value": "59개"
         },
         {
           "label": "신규 편입",
@@ -2417,7 +2684,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "60개"
+          "value": "59개"
         },
         {
           "label": "기준",
@@ -2425,7 +2692,7 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 30개",
+        "댄스·음악 챌린지 29개",
         "상황형 코미디·짧은 사건 17개",
         "편집·슬로우드 사운드 5개",
         "K-pop·아이돌 파생 2개"
@@ -2451,8 +2718,8 @@
               "title": "Magic Slate For Kids😂✍️#shorts #comedy #funny #olidavines",
               "thumbnail": "https://i.ytimg.com/vi/i0kq8RV0anc/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/i0kq8RV0anc",
-              "views": "101,970,800",
-              "likes": "678,704",
+              "views": "102,048,110",
+              "likes": "678,698",
               "duration": "0:32",
               "cluster": "상황형 코미디·짧은 사건"
             },
@@ -2475,7 +2742,7 @@
             },
             {
               "label": "#2",
-              "text": "Magic Slate For Kids😂✍️#shorts #comedy #f… · 조회 101,970,800 · 좋아요 678,704 · 32초 · 상황형 코미디·짧은 사건"
+              "text": "Magic Slate For Kids😂✍️#shorts #comedy #f… · 조회 102,048,110 · 좋아요 678,698 · 32초 · 상황형 코미디·짧은 사건"
             },
             {
               "label": "#3",
@@ -2488,11 +2755,11 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 30개 / 50%"
+              "text": "댄스·음악 챌린지 29개 / 49%"
             },
             {
               "label": "감지 기준",
-              "text": "12/18 랭킹·API 재감지 60개 / 신규 편입 43개 / 기존 재확인 17개"
+              "text": "12/18 랭킹·API 재감지 59개 / 신규 편입 43개 / 기존 재확인 16개"
             },
             {
               "label": "반응 밀도",
@@ -2513,11 +2780,11 @@
             },
             {
               "label": "길이",
-              "text": "40초 미만 60개 / 제한 근접 4개 / 평균 21초"
+              "text": "40초 미만 59개 / 제한 근접 4개 / 평균 21초"
             },
             {
               "label": "변화",
-              "text": "댄스·음악 챌린지 비중 +24%p / 오늘 랭킹에서 가장 빠르게 확대"
+              "text": "댄스·음악 챌린지 비중 +23%p / 오늘 랭킹에서 가장 빠르게 확대"
             },
             {
               "label": "검토 포인트",
@@ -2534,11 +2801,11 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
-          "value": "25개"
+          "value": "24개"
         },
         {
           "label": "신규 편입",
@@ -2546,7 +2813,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "25개"
+          "value": "24개"
         },
         {
           "label": "기준",
@@ -2554,7 +2821,7 @@
         }
       ],
       "badges": [
-        "댄스·음악 챌린지 25개",
+        "댄스·음악 챌린지 24개",
         "편집·슬로우드 사운드 4개",
         "상황형 코미디·짧은 사건 4개",
         "K-pop·아이돌 파생 2개"
@@ -2569,8 +2836,8 @@
               "title": "BOOM CLAP 💦 Did we win this trend? 🤭🥰 100K likes for the...",
               "thumbnail": "https://i.ytimg.com/vi/2MpOcrCNjsQ/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/2MpOcrCNjsQ",
-              "views": "9,270,222",
-              "likes": "95,039",
+              "views": "9,338,593",
+              "likes": "95,421",
               "duration": "0:12",
               "cluster": "댄스·음악 챌린지"
             },
@@ -2580,8 +2847,8 @@
               "title": "Taki Taki | Jhyam Param | Pahadi Song | Dance | Dance Cha...",
               "thumbnail": "https://i.ytimg.com/vi/mZy8BJu7Wo4/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/mZy8BJu7Wo4",
-              "views": "8,578,411",
-              "likes": "46,561",
+              "views": "8,836,035",
+              "likes": "47,919",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             },
@@ -2600,11 +2867,11 @@
           "items": [
             {
               "label": "#1",
-              "text": "BOOM CLAP 💦 Did we win this trend? 🤭🥰 100… · 조회 9,270,222 · 좋아요 95,039 · 12초 · 댄스·음악 챌린지"
+              "text": "BOOM CLAP 💦 Did we win this trend? 🤭🥰 100… · 조회 9,338,593 · 좋아요 95,421 · 12초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
-              "text": "Taki Taki | Jhyam Param | Pahadi Song | D… · 조회 8,578,411 · 좋아요 46,561 · 14초 · 댄스·음악 챌린지"
+              "text": "Taki Taki | Jhyam Param | Pahadi Song | D… · 조회 8,836,035 · 좋아요 47,919 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
@@ -2617,15 +2884,15 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 25개 / 100%"
+              "text": "댄스·음악 챌린지 24개 / 100%"
             },
             {
               "label": "감지 기준",
-              "text": "12/18 랭킹·API 재감지 25개 / 신규 편입 18개 / 기존 재확인 7개"
+              "text": "12/18 랭킹·API 재감지 24개 / 신규 편입 18개 / 기존 재확인 6개"
             },
             {
               "label": "반응 밀도",
-              "text": "BOOM CLAP 💦 Did we win this trend? 🤭🥰 100… · 좋아요 95,039 · 조회 대비 1.0%"
+              "text": "BOOM CLAP 💦 Did we win this trend? 🤭🥰 100… · 좋아요 95,421 · 조회 대비 1.0%"
             },
             {
               "label": "API 조건",
@@ -2642,11 +2909,11 @@
             },
             {
               "label": "참고 영상",
-              "text": "BOOM CLAP 💦 Did we win this trend? 🤭🥰 100K li… · 조회 9,270,222 · 좋아요 95,039"
+              "text": "BOOM CLAP 💦 Did we win this trend? 🤭🥰 100K li… · 조회 9,338,593 · 좋아요 95,421"
             },
             {
               "label": "길이",
-              "text": "40초 미만 25개 / 제한 근접 1개 / 평균 18초"
+              "text": "40초 미만 24개 / 제한 근접 1개 / 평균 18초"
             },
             {
               "label": "변화",
@@ -2672,7 +2939,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -2800,7 +3067,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -2936,7 +3203,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -3065,7 +3332,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -3100,8 +3367,8 @@
               "title": "This dance is so hard😨#kpop#neon#a2olite#dance#dancechall...",
               "thumbnail": "https://i.ytimg.com/vi/JFJuWhcrsdk/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/JFJuWhcrsdk",
-              "views": "9,575,534",
-              "likes": "100,744",
+              "views": "9,612,520",
+              "likes": "101,077",
               "duration": "0:21",
               "cluster": "댄스·음악 챌린지"
             },
@@ -3131,7 +3398,7 @@
           "items": [
             {
               "label": "#1",
-              "text": "This dance is so hard😨#kpop#neon#a2olite#… · 조회 9,575,534 · 좋아요 100,744 · 21초 · 댄스·음악 챌린지"
+              "text": "This dance is so hard😨#kpop#neon#a2olite#… · 조회 9,612,520 · 좋아요 101,077 · 21초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
@@ -3156,7 +3423,7 @@
             },
             {
               "label": "반응 밀도",
-              "text": "This dance is so hard😨#kpop#neon#a2olite#… · 좋아요 100,744 · 조회 대비 1.1%"
+              "text": "This dance is so hard😨#kpop#neon#a2olite#… · 좋아요 101,077 · 조회 대비 1.1%"
             },
             {
               "label": "API 조건",
@@ -3173,7 +3440,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "This dance is so hard😨#kpop#neon#a2olite#danc… · 조회 9,575,534 · 좋아요 100,744"
+              "text": "This dance is so hard😨#kpop#neon#a2olite#danc… · 조회 9,612,520 · 좋아요 101,077"
             },
             {
               "label": "길이",
@@ -3203,7 +3470,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "10786개"
+          "value": "10803개"
         },
         {
           "label": "오늘 감지",
@@ -3331,7 +3598,7 @@
       "metrics": [
         {
           "label": "전체 표시",
-          "value": "2234개"
+          "value": "2248개"
         },
         {
           "label": "오늘 감지",
@@ -3365,8 +3632,8 @@
               "title": "Jingle bell Brazilian dance trend #trend #shorts",
               "thumbnail": "https://i.ytimg.com/vi/0c2qDf0B3fo/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/0c2qDf0B3fo",
-              "views": "10,145,603",
-              "likes": "151,498",
+              "views": "10,154,670",
+              "likes": "151,525",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             },
@@ -3387,8 +3654,8 @@
               "title": "마카레나 댄스 챌린지.. 잠깐, 왜 나만 두고 가는 거야?!ㅠㅠ 😭",
               "thumbnail": "https://i.ytimg.com/vi/tHpa0ruwGMg/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/tHpa0ruwGMg",
-              "views": "1,198,195",
-              "likes": "3,681",
+              "views": "1,198,365",
+              "likes": "3,680",
               "duration": "0:10",
               "cluster": "댄스·음악 챌린지"
             }
@@ -3396,7 +3663,7 @@
           "items": [
             {
               "label": "#1",
-              "text": "Jingle bell Brazilian dance trend #trend… · 조회 10,145,603 · 좋아요 151,498 · 14초 · 댄스·음악 챌린지"
+              "text": "Jingle bell Brazilian dance trend #trend… · 조회 10,154,670 · 좋아요 151,525 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
@@ -3404,7 +3671,7 @@
             },
             {
               "label": "#3",
-              "text": "마카레나 댄스 챌린지. / 잠깐, 왜 나만 두고 가는 거야?!ㅠㅠ 😭 · 조회 1,198,195 · 좋아요 3,681 · 10초 · 댄스·음악 챌린지"
+              "text": "마카레나 댄스 챌린지. / 잠깐, 왜 나만 두고 가는 거야?!ㅠㅠ 😭 · 조회 1,198,365 · 좋아요 3,680 · 10초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -3421,7 +3688,7 @@
             },
             {
               "label": "반응 밀도",
-              "text": "Jingle bell Brazilian dance trend #trend… · 좋아요 151,498 · 조회 대비 1.5%"
+              "text": "Jingle bell Brazilian dance trend #trend… · 좋아요 151,525 · 조회 대비 1.5%"
             },
             {
               "label": "API 조건",
@@ -3438,7 +3705,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "Jingle bell Brazilian dance trend #trend #sho… · 조회 10,145,603 · 좋아요 151,498"
+              "text": "Jingle bell Brazilian dance trend #trend #sho… · 조회 10,154,670 · 좋아요 151,525"
             },
             {
               "label": "길이",
@@ -3447,273 +3714,6 @@
             {
               "label": "변화",
               "text": "상황형 코미디·짧은 사건 비중 +20%p / 오늘 랭킹에서 가장 빠르게 확대"
-            },
-            {
-              "label": "검토 포인트",
-              "text": "첫 프레임에서 결과 질문을 만들고 마지막 컷에서 보상 회수"
-            }
-          ]
-        }
-      ],
-      "sources": [],
-      "creatorCards": []
-    }
-  },
-  {
-    "dateKey": "2026-12-14",
-    "updatedAt": "2026-12-14T18:38:15+09:00",
-    "updatedLabel": "12/14 18:38",
-    "global": {
-      "title": "트렌드 분석",
-      "metrics": [
-        {
-          "label": "전체 표시",
-          "value": "10786개"
-        },
-        {
-          "label": "오늘 감지",
-          "value": "57개"
-        },
-        {
-          "label": "신규 편입",
-          "value": "33개"
-        },
-        {
-          "label": "분석 표본",
-          "value": "57개"
-        },
-        {
-          "label": "기준",
-          "value": "50,000뷰 이상"
-        }
-      ],
-      "badges": [
-        "댄스·음악 챌린지 30개",
-        "상황형 코미디·짧은 사건 10개",
-        "편집·슬로우드 사운드 3개",
-        "K-pop·아이돌 파생 3개"
-      ],
-      "cards": [
-        {
-          "title": "핵심 영상",
-          "videos": [
-            {
-              "id": "RRbyC5BeAgw",
-              "rank": "#1",
-              "title": "Sheru Bhai Ne Dara Diya 🦁😂 #funny #comedy #shortsfeed #tr...",
-              "thumbnail": "https://i.ytimg.com/vi/RRbyC5BeAgw/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/RRbyC5BeAgw",
-              "views": "141,756,157",
-              "likes": "1,001,668",
-              "duration": "0:32",
-              "cluster": "댄스·음악 챌린지"
-            },
-            {
-              "id": "Y39JLAG061I",
-              "rank": "#2",
-              "title": "#funny #comedy #parenting #memes",
-              "thumbnail": "https://i.ytimg.com/vi/Y39JLAG061I/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/Y39JLAG061I",
-              "views": "139,835,352",
-              "likes": "703,208",
-              "duration": "0:31",
-              "cluster": "상황형 코미디·짧은 사건"
-            },
-            {
-              "id": "-lc7DTHMffc",
-              "rank": "#3",
-              "title": "Por favor comparte con tus amigos #pov #herramientas #ske...",
-              "thumbnail": "https://i.ytimg.com/vi/-lc7DTHMffc/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/-lc7DTHMffc",
-              "views": "115,102,146",
-              "likes": "65,085",
-              "duration": "0:31",
-              "cluster": "제목·조회수 기반 급상승"
-            }
-          ],
-          "items": [
-            {
-              "label": "#1",
-              "text": "Sheru Bhai Ne Dara Diya 🦁😂 #funny #comedy… · 조회 141,756,157 · 좋아요 1,001,668 · 32초 · 댄스·음악 챌린지"
-            },
-            {
-              "label": "#2",
-              "text": "#funny #comedy #parenting #memes · 조회 139,835,352 · 좋아요 703,208 · 31초 · 상황형 코미디·짧은 사건"
-            },
-            {
-              "label": "#3",
-              "text": "Por favor comparte con tus amigos #pov #h… · 조회 115,102,146 · 좋아요 65,085 · 31초 · 제목·조회수 기반 급상승"
-            }
-          ]
-        },
-        {
-          "title": "오늘 신호",
-          "items": [
-            {
-              "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 30개 / 53%"
-            },
-            {
-              "label": "감지 기준",
-              "text": "12/14 랭킹·API 재감지 57개 / 신규 편입 33개 / 기존 재확인 24개"
-            },
-            {
-              "label": "반응 밀도",
-              "text": "Sheru Bhai Ne Dara Diya 🦁😂 #funny #comedy… · 좋아요 1,001,668 · 조회 대비 0.7%"
-            }
-          ]
-        },
-        {
-          "title": "제작 액션",
-          "items": [
-            {
-              "label": "우선 적용",
-              "text": "음악 훅과 따라 하기 쉬운 동작을 초반에 배치하고, 루프가 자연스럽게 이어지게 만듦"
-            },
-            {
-              "label": "참고 영상",
-              "text": "Sheru Bhai Ne Dara Diya 🦁😂 #funny #comedy #sh… · 조회 141,756,157 · 좋아요 1,001,668"
-            },
-            {
-              "label": "길이",
-              "text": "40초 미만 57개 / 제한 근접 1개 / 평균 20초"
-            },
-            {
-              "label": "변화",
-              "text": "댄스·음악 챌린지 비중 +27%p / 오늘 랭킹에서 가장 빠르게 확대"
-            },
-            {
-              "label": "검토 포인트",
-              "text": "첫 프레임에서 결과 질문을 만들고 마지막 컷에서 보상 회수"
-            }
-          ]
-        }
-      ],
-      "sources": [],
-      "creatorCards": []
-    },
-    "api": {
-      "title": "YouTube API 인사이트",
-      "metrics": [
-        {
-          "label": "전체 표시",
-          "value": "2234개"
-        },
-        {
-          "label": "오늘 감지",
-          "value": "25개"
-        },
-        {
-          "label": "신규 편입",
-          "value": "11개"
-        },
-        {
-          "label": "분석 표본",
-          "value": "25개"
-        },
-        {
-          "label": "기준",
-          "value": "50,000뷰 이상"
-        }
-      ],
-      "badges": [
-        "댄스·음악 챌린지 25개",
-        "편집·슬로우드 사운드 3개",
-        "K-pop·아이돌 파생 2개",
-        "상황형 코미디·짧은 사건 1개"
-      ],
-      "cards": [
-        {
-          "title": "핵심 영상",
-          "videos": [
-            {
-              "id": "Y-LvERhFgwI",
-              "rank": "#1",
-              "title": "\"indestructible PS5\" 💀 ps5 edit - PIXEL PAISAGEM (ultra s...",
-              "thumbnail": "https://i.ytimg.com/vi/Y-LvERhFgwI/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/Y-LvERhFgwI",
-              "views": "9,588,749",
-              "likes": "89,645",
-              "duration": "0:23",
-              "cluster": "댄스·음악 챌린지"
-            },
-            {
-              "id": "8VhkqwzNMuE",
-              "rank": "#2",
-              "title": "funny dog dance #reels #subscribe #trending #fypシ #shorts...",
-              "thumbnail": "https://i.ytimg.com/vi/8VhkqwzNMuE/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/8VhkqwzNMuE",
-              "views": "9,275,876",
-              "likes": "62,887",
-              "duration": "0:10",
-              "cluster": "댄스·음악 챌린지"
-            },
-            {
-              "id": "kL1B9L0XKQA",
-              "rank": "#3",
-              "title": "Jingle bell X Brazil dance 🔥🎄🇧🇷",
-              "thumbnail": "https://i.ytimg.com/vi/kL1B9L0XKQA/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/kL1B9L0XKQA",
-              "views": "2,192,467",
-              "likes": "35,677",
-              "duration": "0:16",
-              "cluster": "댄스·음악 챌린지"
-            }
-          ],
-          "items": [
-            {
-              "label": "#1",
-              "text": "\"indestructible PS5\" 💀 ps5 edit - PIXEL P… · 조회 9,588,749 · 좋아요 89,645 · 23초 · 댄스·음악 챌린지"
-            },
-            {
-              "label": "#2",
-              "text": "funny dog dance #reels #subscribe #trendi… · 조회 9,275,876 · 좋아요 62,887 · 10초 · 댄스·음악 챌린지"
-            },
-            {
-              "label": "#3",
-              "text": "Jingle bell X Brazil dance 🔥🎄🇧🇷 · 조회 2,192,467 · 좋아요 35,677 · 16초 · 댄스·음악 챌린지"
-            }
-          ]
-        },
-        {
-          "title": "오늘 신호",
-          "items": [
-            {
-              "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 25개 / 100%"
-            },
-            {
-              "label": "감지 기준",
-              "text": "12/14 랭킹·API 재감지 25개 / 신규 편입 11개 / 기존 재확인 14개"
-            },
-            {
-              "label": "반응 밀도",
-              "text": "\"indestructible PS5\" 💀 ps5 edit - PIXEL P… · 좋아요 89,645 · 조회 대비 0.9%"
-            },
-            {
-              "label": "API 조건",
-              "text": "search / videos / 50,000뷰 이상 / 40초 미만"
-            }
-          ]
-        },
-        {
-          "title": "제작 액션",
-          "items": [
-            {
-              "label": "우선 적용",
-              "text": "음악 훅과 따라 하기 쉬운 동작을 초반에 배치하고, 루프가 자연스럽게 이어지게 만듦"
-            },
-            {
-              "label": "참고 영상",
-              "text": "\"indestructible PS5\" 💀 ps5 edit - PIXEL PAISA… · 조회 9,588,749 · 좋아요 89,645"
-            },
-            {
-              "label": "길이",
-              "text": "40초 미만 25개 / 제한 근접 0개 / 평균 18초"
-            },
-            {
-              "label": "변화",
-              "text": "댄스·음악 챌린지 강세 유지 / 12/14 재감지 표본 기준"
             },
             {
               "label": "검토 포인트",
