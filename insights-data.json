@@ -1,8 +1,8 @@
 [
   {
     "dateKey": "2027-01-01",
-    "updatedAt": "2027-01-01T10:17:59+09:00",
-    "updatedLabel": "1/1 10:17",
+    "updatedAt": "2027-01-01T11:00:44+09:00",
+    "updatedLabel": "1/1 11:00",
     "global": {
       "title": "트렌드 분석",
       "metrics": [
@@ -12,7 +12,7 @@
         },
         {
           "label": "오늘 감지",
-          "value": "180개"
+          "value": "181개"
         },
         {
           "label": "신규 편입",
@@ -20,7 +20,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "180개"
+          "value": "181개"
         },
         {
           "label": "기준",
@@ -38,51 +38,51 @@
           "title": "핵심 영상",
           "videos": [
             {
-              "id": "8nBt2YVMRr0",
+              "id": "CqJ3ne3FxaI",
               "rank": "#1",
+              "title": "POKE the Balloon… It WON’T Pop?! 🎈😱 Science Trick #kidsle...",
+              "thumbnail": "https://i.ytimg.com/vi/CqJ3ne3FxaI/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/CqJ3ne3FxaI",
+              "views": "545,516,857",
+              "likes": "2,720,124",
+              "duration": "0:18",
+              "cluster": "제목·조회수 기반 급상승"
+            },
+            {
+              "id": "8nBt2YVMRr0",
+              "rank": "#2",
               "title": "ShahRukh Khan Cool Trending Dance performance | Daddy Coo...",
               "thumbnail": "https://i.ytimg.com/vi/8nBt2YVMRr0/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/8nBt2YVMRr0",
-              "views": "261,586,766",
-              "likes": "1,742,100",
+              "views": "261,587,009",
+              "likes": "1,742,104",
               "duration": "0:16",
               "cluster": "댄스·음악 챌린지"
             },
             {
               "id": "PlgCUgGKKb0",
-              "rank": "#2",
+              "rank": "#3",
               "title": "\"Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp",
               "thumbnail": "https://i.ytimg.com/vi/PlgCUgGKKb0/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/PlgCUgGKKb0",
-              "views": "159,868,912",
-              "likes": "1,762,187",
+              "views": "159,896,509",
+              "likes": "1,762,547",
               "duration": "0:29",
-              "cluster": "제목·조회수 기반 급상승"
-            },
-            {
-              "id": "3T6JD56kMRk",
-              "rank": "#3",
-              "title": "Pegou os sapatos trocados 🥾❌!!! Com Maria Clara MC Divert...",
-              "thumbnail": "https://i.ytimg.com/vi/3T6JD56kMRk/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/3T6JD56kMRk",
-              "views": "176,338,983",
-              "likes": "1,157,950",
-              "duration": "0:26",
               "cluster": "제목·조회수 기반 급상승"
             }
           ],
           "items": [
             {
               "label": "#1",
-              "text": "ShahRukh Khan Cool Trending Dance perform… · 조회 261,586,766 · 좋아요 1,742,100 · 16초 · 댄스·음악 챌린지"
+              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Scien… · 조회 545,516,857 · 좋아요 2,720,124 · 18초 · 제목·조회수 기반 급상승"
             },
             {
               "label": "#2",
-              "text": "\"Difine Wolf Aura Protection 🐺👑 #auraedit… · 조회 159,868,912 · 좋아요 1,762,187 · 29초 · 제목·조회수 기반 급상승"
+              "text": "ShahRukh Khan Cool Trending Dance perform… · 조회 261,587,009 · 좋아요 1,742,104 · 16초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "Pegou os sapatos trocados 🥾❌!!! Com Maria… · 조회 176,338,983 · 좋아요 1,157,950 · 26초 · 제목·조회수 기반 급상승"
+              "text": "\"Difine Wolf Aura Protection 🐺👑 #auraedit… · 조회 159,896,509 · 좋아요 1,762,547 · 29초 · 제목·조회수 기반 급상승"
             }
           ]
         },
@@ -95,11 +95,11 @@
             },
             {
               "label": "감지 기준",
-              "text": "1/1 랭킹·API 재감지 180개 / 신규 편입 26개 / 기존 재확인 154개"
+              "text": "1/1 랭킹·API 재감지 181개 / 신규 편입 26개 / 기존 재확인 155개"
             },
             {
               "label": "반응 밀도",
-              "text": "\"Difine Wolf Aura Protection 🐺👑 #auraedit… · 좋아요 1,762,187 · 조회 대비 1.1%"
+              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Scien… · 좋아요 2,720,124 · 조회 대비 0.5%"
             }
           ]
         },
@@ -112,15 +112,15 @@
             },
             {
               "label": "참고 영상",
-              "text": "ShahRukh Khan Cool Trending Dance performance… · 조회 261,586,766 · 좋아요 1,742,100"
+              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Science T… · 조회 545,516,857 · 좋아요 2,720,124"
             },
             {
               "label": "길이",
-              "text": "40초 미만 180개 / 제한 근접 9개 / 평균 19초"
+              "text": "40초 미만 181개 / 제한 근접 9개 / 평균 19초"
             },
             {
               "label": "변화",
-              "text": "댄스·음악 챌린지 비중 +53%p / 오늘 랭킹에서 가장 빠르게 확대"
+              "text": "댄스·음악 챌린지 비중 +52%p / 오늘 랭킹에서 가장 빠르게 확대"
             },
             {
               "label": "검토 포인트",
@@ -172,8 +172,8 @@
               "title": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #challenge #da...",
               "thumbnail": "https://i.ytimg.com/vi/Os-GOa9KWPA/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Os-GOa9KWPA",
-              "views": "31,660,117",
-              "likes": "124,814",
+              "views": "31,661,595",
+              "likes": "124,823",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             },
@@ -184,7 +184,7 @@
               "thumbnail": "https://i.ytimg.com/vi/Dx2Xm9pz-oY/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Dx2Xm9pz-oY",
               "views": "28,861,133",
-              "likes": "3,678",
+              "likes": "3,687",
               "duration": "0:13",
               "cluster": "댄스·음악 챌린지"
             },
@@ -194,8 +194,8 @@
               "title": "Taki Taki Trend ❌ Fighting 😂😂 fun by Rising Stars #youtub...",
               "thumbnail": "https://i.ytimg.com/vi/SiHrA4XpKdI/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/SiHrA4XpKdI",
-              "views": "17,465,345",
-              "likes": "66,501",
+              "views": "17,465,976",
+              "likes": "66,521",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             }
@@ -203,15 +203,15 @@
           "items": [
             {
               "label": "#1",
-              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,660,117 · 좋아요 124,814 · 14초 · 댄스·음악 챌린지"
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,661,595 · 좋아요 124,823 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
-              "text": "JASMIN AND JAMES VIRAL TIKTOK DANCE TREND… · 조회 28,861,133 · 좋아요 3,678 · 13초 · 댄스·음악 챌린지"
+              "text": "JASMIN AND JAMES VIRAL TIKTOK DANCE TREND… · 조회 28,861,133 · 좋아요 3,687 · 13초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "Taki Taki Trend ❌ Fighting 😂😂 fun by Risi… · 조회 17,465,345 · 좋아요 66,501 · 14초 · 댄스·음악 챌린지"
+              "text": "Taki Taki Trend ❌ Fighting 😂😂 fun by Risi… · 조회 17,465,976 · 좋아요 66,521 · 14초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -228,7 +228,7 @@
             },
             {
               "label": "반응 밀도",
-              "text": "Jingle bell Brazilian dance trend #trend… · 좋아요 151,890 · 조회 대비 1.5%"
+              "text": "Jingle bell Brazilian dance trend #trend… · 좋아요 151,892 · 조회 대비 1.5%"
             },
             {
               "label": "API 조건",
@@ -245,7 +245,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #c… · 조회 31,660,117 · 좋아요 124,814"
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #c… · 조회 31,661,595 · 좋아요 124,823"
             },
             {
               "label": "길이",
@@ -321,8 +321,8 @@
               "title": "Wait 😍 #comedy #comedyforever #cutebaby #comedymove #funn...",
               "thumbnail": "https://i.ytimg.com/vi/rrwG31rWzwA/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/rrwG31rWzwA",
-              "views": "76,536,251",
-              "likes": "253,901",
+              "views": "76,539,144",
+              "likes": "253,936",
               "duration": "0:17",
               "cluster": "상황형 코미디·짧은 사건"
             },
@@ -332,8 +332,8 @@
               "title": "Giggy Ko Kyu Aaya Gussa 🙄",
               "thumbnail": "https://i.ytimg.com/vi/snLPVp9riyA/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/snLPVp9riyA",
-              "views": "58,129,935",
-              "likes": "290,280",
+              "views": "58,161,116",
+              "likes": "291,024",
               "duration": "0:14",
               "cluster": "제목·조회수 기반 급상승"
             }
@@ -345,11 +345,11 @@
             },
             {
               "label": "#2",
-              "text": "Wait 😍 #comedy #comedyforever #cutebaby #… · 조회 76,536,251 · 좋아요 253,901 · 17초 · 상황형 코미디·짧은 사건"
+              "text": "Wait 😍 #comedy #comedyforever #cutebaby #… · 조회 76,539,144 · 좋아요 253,936 · 17초 · 상황형 코미디·짧은 사건"
             },
             {
               "label": "#3",
-              "text": "Giggy Ko Kyu Aaya Gussa 🙄 · 조회 58,129,935 · 좋아요 290,280 · 14초 · 제목·조회수 기반 급상승"
+              "text": "Giggy Ko Kyu Aaya Gussa 🙄 · 조회 58,161,116 · 좋아요 291,024 · 14초 · 제목·조회수 기반 급상승"
             }
           ]
         },
@@ -461,8 +461,8 @@
               "title": "China timur mulai bersuara 🥳 Asep Lea dan Neneng #trend #...",
               "thumbnail": "https://i.ytimg.com/vi/vXu3hvdNCIM/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/vXu3hvdNCIM",
-              "views": "6,116,330",
-              "likes": "25,540",
+              "views": "6,116,905",
+              "likes": "25,541",
               "duration": "0:15",
               "cluster": "댄스·음악 챌린지"
             }
@@ -478,7 +478,7 @@
             },
             {
               "label": "#3",
-              "text": "China timur mulai bersuara 🥳 Asep Lea dan… · 조회 6,116,330 · 좋아요 25,540 · 15초 · 댄스·음악 챌린지"
+              "text": "China timur mulai bersuara 🥳 Asep Lea dan… · 조회 6,116,905 · 좋아요 25,541 · 15초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -546,7 +546,7 @@
         },
         {
           "label": "오늘 감지",
-          "value": "48개"
+          "value": "47개"
         },
         {
           "label": "신규 편입",
@@ -554,7 +554,7 @@
         },
         {
           "label": "분석 표본",
-          "value": "48개"
+          "value": "47개"
         },
         {
           "label": "기준",
@@ -572,30 +572,19 @@
           "title": "핵심 영상",
           "videos": [
             {
-              "id": "CqJ3ne3FxaI",
-              "rank": "#1",
-              "title": "POKE the Balloon… It WON’T Pop?! 🎈😱 Science Trick #kidsle...",
-              "thumbnail": "https://i.ytimg.com/vi/CqJ3ne3FxaI/hqdefault.jpg",
-              "url": "https://www.youtube.com/shorts/CqJ3ne3FxaI",
-              "views": "534,569,144",
-              "likes": "2,670,095",
-              "duration": "0:18",
-              "cluster": "제목·조회수 기반 급상승"
-            },
-            {
               "id": "nHggrW184aM",
-              "rank": "#2",
+              "rank": "#1",
               "title": "The pup had to swim back twice — baby elephant dunked him...",
               "thumbnail": "https://i.ytimg.com/vi/nHggrW184aM/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/nHggrW184aM",
-              "views": "127,632,619",
-              "likes": "1,121,298",
+              "views": "127,819,865",
+              "likes": "1,124,351",
               "duration": "0:22",
               "cluster": "상황형 코미디·짧은 사건"
             },
             {
               "id": "tYyOH-PaYJs",
-              "rank": "#3",
+              "rank": "#2",
               "title": "#Excavator #Tractor #ConstructionVehicles #KidsCartoon #S...",
               "thumbnail": "https://i.ytimg.com/vi/tYyOH-PaYJs/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/tYyOH-PaYJs",
@@ -603,20 +592,31 @@
               "likes": "868,600",
               "duration": "0:35",
               "cluster": "제목·조회수 기반 급상승"
+            },
+            {
+              "id": "a-IfQdLIESU",
+              "rank": "#3",
+              "title": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال #funny...",
+              "thumbnail": "https://i.ytimg.com/vi/a-IfQdLIESU/hqdefault.jpg",
+              "url": "https://www.youtube.com/shorts/a-IfQdLIESU",
+              "views": "124,048,492",
+              "likes": "796,354",
+              "duration": "0:25",
+              "cluster": "상황형 코미디·짧은 사건"
             }
           ],
           "items": [
             {
               "label": "#1",
-              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Scien… · 조회 534,569,144 · 좋아요 2,670,095 · 18초 · 제목·조회수 기반 급상승"
+              "text": "The pup had to swim back twice — baby ele… · 조회 127,819,865 · 좋아요 1,124,351 · 22초 · 상황형 코미디·짧은 사건"
             },
             {
               "label": "#2",
-              "text": "The pup had to swim back twice — baby ele… · 조회 127,632,619 · 좋아요 1,121,298 · 22초 · 상황형 코미디·짧은 사건"
+              "text": "#Excavator #Tractor #ConstructionVehicles… · 조회 123,058,240 · 좋아요 868,600 · 35초 · 제목·조회수 기반 급상승"
             },
             {
               "label": "#3",
-              "text": "#Excavator #Tractor #ConstructionVehicles… · 조회 123,058,240 · 좋아요 868,600 · 35초 · 제목·조회수 기반 급상승"
+              "text": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتع… · 조회 124,048,492 · 좋아요 796,354 · 25초 · 상황형 코미디·짧은 사건"
             }
           ]
         },
@@ -625,15 +625,15 @@
           "items": [
             {
               "label": "강한 포맷",
-              "text": "댄스·음악 챌린지 21개 / 44%"
+              "text": "댄스·음악 챌린지 21개 / 45%"
             },
             {
               "label": "감지 기준",
-              "text": "12/30 랭킹·API 재감지 48개 / 신규 편입 22개 / 기존 재확인 26개"
+              "text": "12/30 랭킹·API 재감지 47개 / 신규 편입 22개 / 기존 재확인 25개"
             },
             {
               "label": "반응 밀도",
-              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Scien… · 좋아요 2,670,095 · 조회 대비 0.5%"
+              "text": "The pup had to swim back twice — baby ele… · 좋아요 1,124,351 · 조회 대비 0.9%"
             }
           ]
         },
@@ -646,11 +646,11 @@
             },
             {
               "label": "참고 영상",
-              "text": "POKE the Balloon… It WON’T Pop?! 🎈😱 Science T… · 조회 534,569,144 · 좋아요 2,670,095"
+              "text": "The pup had to swim back twice — baby elephan… · 조회 127,819,865 · 좋아요 1,124,351"
             },
             {
               "label": "길이",
-              "text": "40초 미만 48개 / 제한 근접 3개 / 평균 21초"
+              "text": "40초 미만 47개 / 제한 근접 3개 / 평균 21초"
             },
             {
               "label": "변화",
@@ -866,8 +866,8 @@
               "title": "Rock Paper Scissors Trapdoors",
               "thumbnail": "https://i.ytimg.com/vi/Cpu37OcZkDs/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Cpu37OcZkDs",
-              "views": "114,061,662",
-              "likes": "1,049,760",
+              "views": "114,105,912",
+              "likes": "1,050,221",
               "duration": "0:37",
               "cluster": "제목·조회수 기반 급상승"
             }
@@ -883,7 +883,7 @@
             },
             {
               "label": "#3",
-              "text": "Rock Paper Scissors Trapdoors · 조회 114,061,662 · 좋아요 1,049,760 · 37초 · 제목·조회수 기반 급상승"
+              "text": "Rock Paper Scissors Trapdoors · 조회 114,105,912 · 좋아요 1,050,221 · 37초 · 제목·조회수 기반 급상승"
             }
           ]
         },
@@ -995,7 +995,7 @@
               "title": "Ishowspeed With The Legend Edit -- #shorts #edit",
               "thumbnail": "https://i.ytimg.com/vi/MHNrF-4Yytg/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/MHNrF-4Yytg",
-              "views": "5,316,083",
+              "views": "5,323,056",
               "likes": "확인 필요",
               "duration": "0:10",
               "cluster": "댄스·음악 챌린지"
@@ -1012,7 +1012,7 @@
             },
             {
               "label": "#3",
-              "text": "Ishowspeed With The Legend Edit -- #short… · 조회 5,316,083 · 좋아요 확인 필요 · 10초 · 댄스·음악 챌린지"
+              "text": "Ishowspeed With The Legend Edit -- #short… · 조회 5,323,056 · 좋아요 확인 필요 · 10초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -1251,8 +1251,8 @@
               "title": "Radha Krishna Dance on AEROPLANE Song! ✈️😍 | Trending Dan...",
               "thumbnail": "https://i.ytimg.com/vi/tpQvxBIclno/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/tpQvxBIclno",
-              "views": "5,574,024",
-              "likes": "98,038",
+              "views": "5,574,429",
+              "likes": "98,073",
               "duration": "0:18",
               "cluster": "댄스·음악 챌린지"
             },
@@ -1262,8 +1262,8 @@
               "title": "TRIO DANCE | ALL BLACK, NO STRESS 🖤 #triodance #allblack...",
               "thumbnail": "https://i.ytimg.com/vi/VWjAtBJi5O8/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/VWjAtBJi5O8",
-              "views": "4,320,027",
-              "likes": "64,415",
+              "views": "4,327,531",
+              "likes": "64,498",
               "duration": "0:18",
               "cluster": "댄스·음악 챌린지"
             }
@@ -1275,11 +1275,11 @@
             },
             {
               "label": "#2",
-              "text": "Radha Krishna Dance on AEROPLANE Song! ✈️… · 조회 5,574,024 · 좋아요 98,038 · 18초 · 댄스·음악 챌린지"
+              "text": "Radha Krishna Dance on AEROPLANE Song! ✈️… · 조회 5,574,429 · 좋아요 98,073 · 18초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "TRIO DANCE | ALL BLACK, NO STRESS 🖤 #trio… · 조회 4,320,027 · 좋아요 64,415 · 18초 · 댄스·음악 챌린지"
+              "text": "TRIO DANCE | ALL BLACK, NO STRESS 🖤 #trio… · 조회 4,327,531 · 좋아요 64,498 · 18초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -1529,8 +1529,8 @@
               "title": "shawty got low low low low low . 💛 #short #shorts #Gregor...",
               "thumbnail": "https://i.ytimg.com/vi/xBssBQWlgCA/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/xBssBQWlgCA",
-              "views": "5,848,702",
-              "likes": "138,541",
+              "views": "5,853,444",
+              "likes": "138,619",
               "duration": "0:26",
               "cluster": "댄스·음악 챌린지"
             }
@@ -1546,7 +1546,7 @@
             },
             {
               "label": "#3",
-              "text": "shawty got low low low low low / 💛 #short… · 조회 5,848,702 · 좋아요 138,541 · 26초 · 댄스·음악 챌린지"
+              "text": "shawty got low low low low low / 💛 #short… · 조회 5,853,444 · 좋아요 138,619 · 26초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -1793,8 +1793,8 @@
               "title": "\"Doom Is Cooked?\" - Avengers Doomsday Edit | IMITADORA FU...",
               "thumbnail": "https://i.ytimg.com/vi/Qv2xDCdVD18/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Qv2xDCdVD18",
-              "views": "2,907,355",
-              "likes": "78,823",
+              "views": "2,907,959",
+              "likes": "78,842",
               "duration": "0:27",
               "cluster": "댄스·음악 챌린지"
             }
@@ -1810,7 +1810,7 @@
             },
             {
               "label": "#3",
-              "text": "\"Doom Is Cooked?\" - Avengers Doomsday Edi… · 조회 2,907,355 · 좋아요 78,823 · 27초 · 댄스·음악 챌린지"
+              "text": "\"Doom Is Cooked?\" - Avengers Doomsday Edi… · 조회 2,907,959 · 좋아요 78,842 · 27초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -2316,8 +2316,8 @@
               "title": "TRUMPETS #trending #shorts #dance #couple #viral #fyp",
               "thumbnail": "https://i.ytimg.com/vi/HN_eQ9NsfJQ/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/HN_eQ9NsfJQ",
-              "views": "15,703,634",
-              "likes": "42,044",
+              "views": "15,726,626",
+              "likes": "42,100",
               "duration": "0:10",
               "cluster": "댄스·음악 챌린지"
             },
@@ -2327,8 +2327,8 @@
               "title": "『SUIATSU』Dance challenge #Hyunjin w/ #NEXZ #SOGEON 🐾 @NEX...",
               "thumbnail": "https://i.ytimg.com/vi/a4t_7yq6svg/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/a4t_7yq6svg",
-              "views": "757,979",
-              "likes": "96,993",
+              "views": "758,089",
+              "likes": "96,994",
               "duration": "0:28",
               "cluster": "댄스·음악 챌린지"
             }
@@ -2340,11 +2340,11 @@
             },
             {
               "label": "#2",
-              "text": "TRUMPETS #trending #shorts #dance #couple… · 조회 15,703,634 · 좋아요 42,044 · 10초 · 댄스·음악 챌린지"
+              "text": "TRUMPETS #trending #shorts #dance #couple… · 조회 15,726,626 · 좋아요 42,100 · 10초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
-              "text": "『SUIATSU』Dance challenge #Hyunjin w / #NEX… · 조회 757,979 · 좋아요 96,993 · 28초 · 댄스·음악 챌린지"
+              "text": "『SUIATSU』Dance challenge #Hyunjin w / #NEX… · 조회 758,089 · 좋아요 96,994 · 28초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -2572,8 +2572,8 @@
               "title": "Taki Taki Trend ❌ Fighting 😂😂 fun by Rising Stars #youtub...",
               "thumbnail": "https://i.ytimg.com/vi/SiHrA4XpKdI/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/SiHrA4XpKdI",
-              "views": "17,465,345",
-              "likes": "66,501",
+              "views": "17,465,976",
+              "likes": "66,521",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             },
@@ -2603,7 +2603,7 @@
           "items": [
             {
               "label": "#1",
-              "text": "Taki Taki Trend ❌ Fighting 😂😂 fun by Risi… · 조회 17,465,345 · 좋아요 66,501 · 14초 · 댄스·음악 챌린지"
+              "text": "Taki Taki Trend ❌ Fighting 😂😂 fun by Risi… · 조회 17,465,976 · 좋아요 66,521 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
@@ -2645,7 +2645,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "Taki Taki Trend ❌ Fighting 😂😂 fun by Rising S… · 조회 17,465,345 · 좋아요 66,501"
+              "text": "Taki Taki Trend ❌ Fighting 😂😂 fun by Rising S… · 조회 17,465,976 · 좋아요 66,521"
             },
             {
               "label": "길이",
@@ -2849,8 +2849,8 @@
               "title": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ",
               "thumbnail": "https://i.ytimg.com/vi/kgN7wZXJjKU/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/kgN7wZXJjKU",
-              "views": "4,310,830",
-              "likes": "34,605",
+              "views": "4,318,179",
+              "likes": "34,749",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             },
@@ -2873,7 +2873,7 @@
             },
             {
               "label": "#2",
-              "text": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ · 조회 4,310,830 · 좋아요 34,605 · 14초 · 댄스·음악 챌린지"
+              "text": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ · 조회 4,318,179 · 좋아요 34,749 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
@@ -2894,7 +2894,7 @@
             },
             {
               "label": "반응 밀도",
-              "text": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ · 좋아요 34,605 · 조회 대비 0.8%"
+              "text": "요즘 쇼츠에서 난리 난 NEON 노래 한 글자 챌린지 도전! 마지막 뭐야ㅋㅋ · 좋아요 34,749 · 조회 대비 0.8%"
             },
             {
               "label": "API 조건",
@@ -3115,8 +3115,8 @@
               "title": "KATSEYE Speed-Up Dance Battle — Who Survived MAX Speed? ⚡...",
               "thumbnail": "https://i.ytimg.com/vi/xfaqtGEH7M4/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/xfaqtGEH7M4",
-              "views": "6,747,441",
-              "likes": "45,992",
+              "views": "6,753,382",
+              "likes": "46,002",
               "duration": "0:20",
               "cluster": "댄스·음악 챌린지"
             },
@@ -3139,7 +3139,7 @@
             },
             {
               "label": "#2",
-              "text": "KATSEYE Speed-Up Dance Battle — Who Survi… · 조회 6,747,441 · 좋아요 45,992 · 20초 · 댄스·음악 챌린지"
+              "text": "KATSEYE Speed-Up Dance Battle — Who Survi… · 조회 6,753,382 · 좋아요 46,002 · 20초 · 댄스·음악 챌린지"
             },
             {
               "label": "#3",
@@ -3393,8 +3393,8 @@
               "title": "할리퀸들이 표정댄스를?! #춤추는채린 #할리퀸 #댄스 #음악 #챌린지 #춤추는곰돌 #춤추는곰돌의랜덤댄스...",
               "thumbnail": "https://i.ytimg.com/vi/Ee2Cl72CtiI/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Ee2Cl72CtiI",
-              "views": "11,681,292",
-              "likes": "29,742",
+              "views": "11,681,866",
+              "likes": "29,744",
               "duration": "0:13",
               "cluster": "댄스·음악 챌린지"
             }
@@ -3410,7 +3410,7 @@
             },
             {
               "label": "#3",
-              "text": "할리퀸들이 표정댄스를?! #춤추는채린 #할리퀸 #댄스 #음악 #챌린지 #춤… · 조회 11,681,292 · 좋아요 29,742 · 13초 · 댄스·음악 챌린지"
+              "text": "할리퀸들이 표정댄스를?! #춤추는채린 #할리퀸 #댄스 #음악 #챌린지 #춤… · 조회 11,681,866 · 좋아요 29,744 · 13초 · 댄스·음악 챌린지"
             }
           ]
         },
@@ -3637,8 +3637,8 @@
               "title": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #challenge #da...",
               "thumbnail": "https://i.ytimg.com/vi/Os-GOa9KWPA/hqdefault.jpg",
               "url": "https://www.youtube.com/shorts/Os-GOa9KWPA",
-              "views": "31,660,117",
-              "likes": "124,814",
+              "views": "31,661,595",
+              "likes": "124,823",
               "duration": "0:14",
               "cluster": "댄스·음악 챌린지"
             },
@@ -3668,7 +3668,7 @@
           "items": [
             {
               "label": "#1",
-              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,660,117 · 좋아요 124,814 · 14초 · 댄스·음악 챌린지"
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린… · 조회 31,661,595 · 좋아요 124,823 · 14초 · 댄스·음악 챌린지"
             },
             {
               "label": "#2",
@@ -3710,7 +3710,7 @@
             },
             {
               "label": "참고 영상",
-              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #c… · 조회 31,660,117 · 좋아요 124,814"
+              "text": "난 힘이없어..🥹#크림서현의랜덤댄스 #댄스챌린지 #유행챌린지 #로카로카챌린지 #c… · 조회 31,661,595 · 좋아요 124,823"
             },
             {
               "label": "길이",
